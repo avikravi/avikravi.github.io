@@ -72,7 +72,7 @@
     "fills": 42,
     "fills_whose_cash_change_is_whole_cents": 16,
     "fills_with_modeled_rounding_fee": 0,
-    "settlements_with_fee_cost": 10
+    "settlements_with_fee_cost": 7
   },
   "pnl_series": [
     {
@@ -330,7 +330,7 @@
       ]
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "day": "0",
       "pnl": "4.236",
       "items": [
@@ -729,7 +729,7 @@
       "change": "0"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "money_in": "35",
       "pnl": "4.236",
       "account_value": "39.236",
@@ -737,8 +737,8 @@
     }
   ],
   "resolution_dates": {
-    "market_settlement_ts": 10,
-    "settlement": 13
+    "market_settlement_ts": 13,
+    "settlement": 10
   },
   "categories": [
     {
@@ -2203,5 +2203,5 @@
     }
   ],
   "max_decimal_places": 5,
-  "updated": "2026-12-16T08:32:37Z"
+  "updated": "2026-12-18T12:43:17Z"
 }
