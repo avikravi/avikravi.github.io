@@ -330,7 +330,7 @@
       ]
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "day": "0",
       "pnl": "4.236",
       "items": [
@@ -729,7 +729,7 @@
       "change": "0"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "money_in": "35",
       "pnl": "4.236",
       "account_value": "39.236",
@@ -737,8 +737,8 @@
     }
   ],
   "resolution_dates": {
-    "market_settlement_ts": 13,
-    "settlement": 10
+    "market_settlement_ts": 14,
+    "settlement": 9
   },
   "categories": [
     {
@@ -2203,5 +2203,5 @@
     }
   ],
   "max_decimal_places": 5,
-  "updated": "2026-12-18T12:43:17Z"
+  "updated": "2026-12-19T12:03:23Z"
 }
