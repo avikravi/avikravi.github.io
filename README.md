@@ -123,4 +123,4 @@ This repo has a `CLAUDE.md` file with the design system, data schemas, and conve
 
 ### Updating /imdb
 
-Export your ratings and watchlist on IMDb, then upload the files (any name) to `imdb/inbox/` at https://github.com/avikravi/avikravi.github.io/upload/master/imdb/inbox and commit. A GitHub Action sorts them, rebuilds the page with posters and streaming info, and commits the result (about 40 minutes for streaming).
+Drop new IMDb ratings or watchlist exports into `imdb/inbox/` (any file name, .csv or .zip), commit and push to master. A GitHub Action sorts them into `imdb/ratings.csv` / `imdb/watchlist.csv`, rebuilds the page with posters and streaming info, and commits the result (about 40 minutes for streaming).

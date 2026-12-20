@@ -994,8 +994,9 @@ imdb/                   URL: /imdb. Added 2026-12-20. "Avi's Ratings": standalon
                          matched by IMDb id (else exact title + year within 1): where = [[service, "sub"|"free", url]],
                          buy = rent/buy exists, jw = JustWatch path. Service names are normalized in clean_service();
                          MY_SERVICES in the page (Netflix, Prime Video, Apple TV, YouTube, YouTube Premium, Samsung TV
-                         Plus) drives "On my services". NEW EXPORTS: Avi uploads IMDb's export files (any name, .csv or .zip) to imdb/inbox/ on github.com
-                         (github.com/avikravi/avikravi.github.io/upload/master/imdb/inbox); scripts/imdb_inbox.py sorts
+                         Plus) drives "On my services". NEW EXPORTS (Avi, 2026-12-20: "i want to just drop it in here and you sort it and update"): Avi
+                         drops IMDb export files in the Claude project chat, never on GitHub himself. The thread copies
+                         them as-is (any name, .csv or .zip) into imdb/inbox/, commits and pushes; scripts/imdb_inbox.py sorts
                          them by header (Position = watchlist, Your Rating = ratings) into imdb/ratings.csv /
                          watchlist.csv and empties the folder (README.md stays), then the build runs. JustWatch
                          rate-limits (429 after ~100 quick calls): the build waits 1s per title and backs off on 429.
