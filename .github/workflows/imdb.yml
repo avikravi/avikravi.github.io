@@ -2,13 +2,17 @@ name: Update IMDb ratings page
 
 # Rebuilds imdb/data.json (adds posters) whenever a new IMDb export is committed
 # as imdb/ratings.csv, or on demand. No secrets: posters come from IMDb's public
-# title-suggestion endpoint.
+# title-suggestion endpoint; streaming availability from JustWatch's public API.
+# Also runs weekly so "where to watch" stays current.
 on:
   push:
     branches: [master]
     paths:
       - imdb/ratings.csv
+      - imdb/watchlist.csv
       - scripts/imdb_build.py
+  schedule:
+    - cron: "41 9 * * 1"   # Mondays: refresh streaming availability
   workflow_dispatch:
 
 permissions:

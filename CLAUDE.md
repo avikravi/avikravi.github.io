@@ -973,21 +973,33 @@ signspark/               URL: /signspark. Added 2026-10-18 (files supplied by Av
                          category, opening in a new tab ("for now", per Avi). To add clips: drop new viz_*.mp4 files in
                          and add their entries to manifest.json.
 imdb/                   URL: /imdb. Added 2026-12-20. "Avi's Ratings": standalone dark page (own tokens, Inter +
-                         Instrument Serif, no site sidebar, unlinked from nav like /kalshi) showing every title from Avi's
-                         IMDb ratings export as a poster card (his rating badge, type tag, hover = IMDb score/directors/
-                         genres, click = IMDb page). Sections: hero poster wall + stats, "best of the best" (9s and 10s),
-                         taste panels (rating spread bars that filter the grid, genre averages for 5+ titles, biggest gaps
-                         vs IMDb), the filterable grid (search, type, genre, sort, rating chips), and "Up next: 2027 goals".
-                         DATA: imdb/ratings.csv is IMDb's raw export (to update, replace it with a fresh export and push).
-                         scripts/imdb_build.py turns it into imdb/data.json and looks up posters via IMDb's public
-                         suggestion endpoint (v2.sg.media-imdb.com, no key), reusing posters already in data.json;
-                         --offline skips lookups (posters null -> gradient placeholder with the title). The Claude cloud
-                         sandbox can't reach that host, so .github/workflows/imdb.yml runs the build on push of the CSV or
-                         script (and on demand) and commits data.json. imdb/watchlist.json is hand-kept: goals, Avi's
-                         services (Netflix, Prime Video, Apple TV, YouTube Premium, Samsung TV Plus as of 2026-12-20) and
-                         the watch list from his "Watch Goals 2027" Claude Doc. Each item's "on" lists his services that
-                         include it (only originals/long-running licenses were marked); "elsewhere" names the service it
-                         lives on if not his; every item also links a live JustWatch search, since movies rotate.
+                         Instrument Serif, no site sidebar, unlinked from nav like /kalshi). Two collections behind a
+                         toggle: "I've watched" (imdb/ratings.csv, IMDb's ratings export) and "Want to watch"
+                         (imdb/watchlist.csv, IMDb's watchlist export, minus anything already rated, video games and
+                         music videos dropped). Watchlist cards show "~7.4", a predicted rating: IMDb score + 0.6 x my
+                         average (me - IMDb) gap across its genres + 0.4 x the gap for its type, each gap shrunk toward my
+                         overall gap (k=3). Label it a guess, never a rating. Sections: hero poster wall + stats, 9s and
+                         10s strip, taste panels (rating bars, genre averages, biggest gaps vs IMDb, per-month "When I
+                         watched" bars; all click through to filters), the explorer, "Up next: 2027 goals".
+                         EXPLORER: search, type (Movies/Series/Docs/Specials; group "Doc" = Documentary genre), 16 sorts,
+                         released (decade/year), watched/added (year/month), length, IMDb score, me vs IMDb, where to
+                         watch (On my services, Free, each service, rent/buy only, not streaming), rating chips, genre
+                         chips (any/all), with live counts. Views: Posters, Diary (by month), Tiers (by rating), Decades
+                         and Genres (horizontal shelves), Table (click headers to sort). Every filter/view is in the
+                         query string (?mode=want&view=table&svc=mine...), so links are shareable. "Surprise me" picks
+                         a 7.5+ title from the current filter. Grid/diary/table render in pages ("Show more").
+                         DATA: scripts/imdb_build.py -> imdb/data.json ({titles, want, streaming_checked}). Posters from
+                         IMDb's public suggestion endpoint (v2.sg.media-imdb.com, cached in data.json, JustWatch poster
+                         as fallback). Streaming (US) from JustWatch's public GraphQL (apis.justwatch.com, no key),
+                         matched by IMDb id (else exact title + year within 1): where = [[service, "sub"|"free", url]],
+                         buy = rent/buy exists, jw = JustWatch path. Service names are normalized in clean_service();
+                         MY_SERVICES in the page (Netflix, Prime Video, Apple TV, YouTube, YouTube Premium, Samsung TV
+                         Plus) drives "On my services". The Claude cloud sandbox can't reach either host, so
+                         .github/workflows/imdb.yml runs the build on push of the CSVs/script, weekly (Mon 09:41 UTC) to
+                         refresh availability, and on demand, then commits data.json. --offline rebuilds without network
+                         and keeps the last known posters/availability. If every JustWatch call fails it keeps the old
+                         availability. imdb/goals.json is hand-kept (goals, services, the "Watch Goals 2027" Claude Doc
+                         list); items matching a title in data.json use its live availability instead of the hand marks.
 hp-pmm-worksheet.html    Thin meta-refresh redirect stub → /hp (old pre-2026-08-22 URL, kept so
                          any existing links don't 404).
 zgx-nano-case-study.html Thin meta-refresh redirect stub → /hp/case-study (old pre-2026-08-22

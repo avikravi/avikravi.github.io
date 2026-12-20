@@ -240,6 +240,100 @@
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; scroll-behavior: auto !important; }
   }
+
+  /* v2: deeper filters and views */
+  .activity { margin-top: 16px; }
+  .act-bars { display: flex; align-items: flex-end; gap: 4px; height: 120px; padding-top: 8px; }
+  .act-col { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; cursor: pointer; min-width: 0; background: none; border: 0; padding: 0; font: inherit; color: inherit; }
+  .act-col .bar { width: 100%; border-radius: 4px 4px 2px 2px; background: linear-gradient(180deg, var(--accent), #b8900f); opacity: 0.85; transition: opacity .15s; }
+  .act-col .n { font-size: 10.5px; color: var(--ink-faint); margin-bottom: 3px; font-variant-numeric: tabular-nums; }
+  .act-col:hover .bar, .act-col.on .bar { opacity: 1; box-shadow: 0 0 0 2px rgba(245,197,24,0.35); }
+  .act-col.dim .bar { opacity: 0.25; }
+  .act-labels { display: flex; gap: 4px; margin-top: 6px; }
+  .act-labels span { flex: 1 1 0; text-align: center; font-size: 10.5px; color: var(--ink-faint); min-width: 0; overflow: hidden; white-space: nowrap; }
+  .act-sub { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: var(--ink-faint); font-size: 12.5px; margin-top: 10px; }
+
+  .tools-row2 { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+  .tools-row2 select { padding-top: 7px; padding-bottom: 7px; }
+  .lbl-sm { color: var(--ink-faint); font-size: 12.5px; }
+  .btn { background: var(--bg-2); border: 1px solid var(--line-2); color: var(--ink); font: inherit; font-size: 13px; padding: 8px 14px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
+  .btn:hover { border-color: var(--accent); }
+  .btn.accent { background: var(--accent); color: #000; border-color: var(--accent); font-weight: 600; }
+  .genre-chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; margin-top: 10px; scrollbar-width: thin; }
+  .genre-chips .chip { white-space: nowrap; }
+  .chip .ct { color: var(--ink-faint); font-size: 11px; }
+  .match { display: inline-flex; font-size: 11.5px; }
+  .match button { background: none; border: 1px solid var(--line-2); color: var(--ink-faint); font: inherit; padding: 4px 9px; cursor: pointer; }
+  .match button:first-child { border-radius: 999px 0 0 999px; }
+  .match button:last-child { border-radius: 0 999px 999px 0; border-left: 0; }
+  .match button.on { color: var(--ink); background: rgba(255,255,255,0.08); }
+  .view-seg button { display: inline-flex; align-items: center; gap: 6px; }
+  .view-seg svg { width: 14px; height: 14px; }
+  .active-filters { display: flex; gap: 6px; flex-wrap: wrap; }
+  .af { background: rgba(245,197,24,0.12); border: 1px solid rgba(245,197,24,0.4); color: var(--ink); font: inherit; font-size: 12px; padding: 3px 9px; border-radius: 999px; cursor: pointer; }
+  .af::after { content: " ×"; color: var(--ink-faint); }
+
+  .group { margin-bottom: 38px; }
+  .group-head { display: flex; align-items: baseline; gap: 14px; margin: 0 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .group-head h3 { margin: 0; font-size: 30px; line-height: 1; }
+  .group-head .gm { color: var(--ink-faint); font-size: 13px; }
+  .group-head .gm b { color: var(--ink); font-weight: 600; }
+  .tier { display: grid; grid-template-columns: 92px 1fr; gap: 0; margin-bottom: 10px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--card); }
+  .tier-label { display: flex; flex-direction: column; align-items: center; justify-content: center; color: #0b0b0f; font-weight: 800; font-size: 34px; line-height: 1; gap: 4px; }
+  .tier-label small { font-size: 11px; font-weight: 700; opacity: 0.75; }
+  .tier-row { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px; }
+  .mini { width: 74px; position: relative; text-decoration: none; }
+  .mini .poster { border-radius: 7px; box-shadow: none; }
+  .mini .ph { font-size: 12px; padding: 6px; }
+  .mini .ph small { display: none; }
+  .mini:hover .poster, .mini:focus-visible .poster { transform: translateY(-3px) scale(1.04); box-shadow: 0 0 0 2px var(--accent); }
+  .mini .tip { display: none; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+  table.list { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 860px; }
+  table.list th { text-align: left; font-weight: 600; color: var(--ink-faint); font-size: 12px; padding: 11px 12px; border-bottom: 1px solid var(--line-2); background: var(--bg-2); position: sticky; top: 0; cursor: pointer; white-space: nowrap; user-select: none; }
+  table.list th:hover { color: var(--ink); }
+  table.list th.sorted { color: var(--accent); }
+  table.list td { padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  table.list tr:hover td { background: rgba(255,255,255,0.025); }
+  table.list td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  table.list .thumb { width: 34px; height: 51px; border-radius: 4px; object-fit: cover; display: block; background: var(--bg-2); }
+  table.list .tname a { text-decoration: none; font-weight: 600; }
+  table.list .tname a:hover { color: var(--accent); }
+  table.list .pill { display: inline-grid; place-items: center; min-width: 28px; height: 24px; border-radius: 7px; color: #0b0b0f; font-weight: 800; font-size: 12.5px; }
+  .pos { color: var(--r8); } .neg { color: var(--rlow); }
+  .card.flash .poster { box-shadow: 0 0 0 3px var(--accent), 0 0 40px rgba(245,197,24,0.5); }
+  @media (max-width: 640px) {
+    .tier { grid-template-columns: 58px 1fr; }
+    .tier-label { font-size: 24px; }
+    .mini { width: 62px; }
+    .view-seg .vt { display: none; }
+    .act-labels span:nth-child(even) { visibility: hidden; }
+  }
+
+  .badge.guess { background: rgba(11,11,15,0.82); border: 2px solid; font-size: 13px; backdrop-filter: blur(4px); }
+  .mode-seg { margin-bottom: 4px; }
+  .mode-seg button { font-size: 14px; padding: 9px 16px; }
+  #spotlight { margin-bottom: 26px; }
+  .spot { display: grid; grid-template-columns: 180px 1fr; gap: 24px; background: linear-gradient(120deg, rgba(245,197,24,0.10), rgba(25,25,33,0.9) 45%); border: 1px solid rgba(245,197,24,0.35); border-radius: 18px; padding: 20px; }
+  .spot h3 { font-size: 40px; line-height: 1; margin: 8px 0 10px; }
+  .spot-meta { color: var(--ink-faint); font-size: 13.5px; margin-bottom: 4px; }
+  .spot p { color: var(--ink-soft); }
+  .spot p b { color: var(--accent); }
+  .spot-poster .poster img { opacity: 1; }
+  @media (max-width: 640px) { .spot { grid-template-columns: 110px 1fr; gap: 14px; } .spot h3 { font-size: 28px; } }
+  .svc-chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; margin-top: 10px; scrollbar-width: thin; }
+  .svc-chips .chip { white-space: nowrap; }
+  .chip.mine-svc { border-color: rgba(125,216,125,0.45); }
+  .where-tags { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 6px; }
+  .wt { font-size: 10.5px; font-weight: 600; padding: 2px 6px; border-radius: 5px; background: rgba(255,255,255,0.06); color: var(--ink-faint); border: 1px solid transparent; white-space: nowrap; text-decoration: none; }
+  .wt.mine { background: rgba(125,216,125,0.14); color: #b9efb9; border-color: rgba(125,216,125,0.35); }
+  .wt.free { background: rgba(92,196,214,0.14); color: #a9e6f0; }
+  .wt.netflix { background: rgba(229,9,20,0.2); color: #ffb3b6; border-color: rgba(229,9,20,0.45); }
+  .wt.prime { background: rgba(0,168,225,0.18); color: #9fdcf2; border-color: rgba(0,168,225,0.45); }
+  .wt.none { background: none; border: 1px dashed var(--line-2); }
+  .poster .on-mine { position: absolute; bottom: 9px; left: 9px; z-index: 2; font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; background: rgba(125,216,125,0.92); color: #06210a; padding: 3px 7px; border-radius: 6px; }
+  .card:hover .on-mine { opacity: 0; }
+  .stream-note { color: var(--ink-faint); font-size: 12px; margin-left: auto; }
 </style>
 </head>
 <body>
@@ -249,7 +343,8 @@
     <nav class="topnav">
       <a href="#best">Best</a>
       <a href="#taste">Taste</a>
-      <a href="#all">Everything</a>
+      <a href="#all" data-mode="watched">Watched</a>
+      <a href="#all" data-mode="want">Want to watch</a>
       <a href="#next">Up next</a>
     </nav>
     <a class="home-link" href="/">avikravi.github.io ↗</a>
@@ -279,12 +374,15 @@
   <section id="taste">
     <div class="wrap">
       <div class="sec-head">
-        <div><h2 class="serif">My taste, in numbers</h2><p>Click a bar to see those titles.</p></div>
+        <div><h2 class="serif">My taste, in numbers</h2><p>Click any bar, genre or month to jump to those titles.</p></div>
       </div>
       <div class="insights">
         <div class="panel"><h3>How I rate</h3><div class="dist" id="dist"></div></div>
         <div class="panel"><h3>Favorite genres (my average, 5+ titles)</h3><ul class="rank" id="genres"></ul></div>
         <div class="panel"><h3>Where I disagree with IMDb most</h3><ul class="rank" id="takes"></ul></div>
+      </div>
+      <div class="panel activity"><h3>When I watched (titles rated per month, click a month to open its diary)</h3>
+        <div class="act-bars" id="actBars"></div><div class="act-labels" id="actLabels"></div><div class="act-sub" id="actSub"></div>
       </div>
     </div>
   </section>
@@ -292,7 +390,11 @@
   <section id="all">
     <div class="wrap">
       <div class="sec-head">
-        <div><h2 class="serif">Everything I've rated</h2><p>Hover a poster for the IMDb score. Click it to open the title on IMDb.</p></div>
+        <div>
+          <div class="seg mode-seg" id="modeSeg" role="group" aria-label="Collection"><button data-v="watched" class="on" id="modeWatched">I've watched</button><button data-v="want" id="modeWant">Want to watch</button></div>
+          <h2 class="serif" id="allTitle" style="margin-top:16px">Everything I've rated</h2><p id="allDek"></p>
+        </div>
+        <button class="btn accent" id="surprise" type="button">🎲 Surprise me</button>
       </div>
     </div>
     <div class="toolbar">
@@ -300,31 +402,80 @@
         <div class="tools">
           <label class="search">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-            <input id="q" type="search" placeholder="Search titles, directors, genres" aria-label="Search">
+            <input id="q" type="search" placeholder="Search titles, directors, genres, years" aria-label="Search">
           </label>
           <div class="seg" id="typeSeg" role="group" aria-label="Type">
             <button data-v="all" class="on">All</button>
             <button data-v="Movie">Movies</button>
             <button data-v="Series">Series</button>
+            <button data-v="Doc">Docs</button>
             <button data-v="Special">Specials</button>
           </div>
-          <select id="genre" aria-label="Genre"><option value="">All genres</option></select>
           <select id="sort" aria-label="Sort">
-            <option value="recent">Recently rated</option>
-            <option value="mine">My rating</option>
-            <option value="imdb">IMDb rating</option>
-            <option value="newest">Release year, newest</option>
-            <option value="oldest">Release year, oldest</option>
-            <option value="takes">Hottest takes</option>
-            <option value="az">Title A to Z</option>
+            <option value="recent">Watched: newest first</option>
+            <option value="earliest">Watched: oldest first</option>
+            <option value="mine">My rating: high to low</option>
+            <option value="minelow">My rating: low to high</option>
+            <option value="imdb">IMDb rating: high to low</option>
+            <option value="newest">Released: newest first</option>
+            <option value="oldest">Released: oldest first</option>
+            <option value="az">Title: A to Z</option>
+            <option value="za">Title: Z to A</option>
+            <option value="long">Length: longest first</option>
+            <option value="short">Length: shortest first</option>
+            <option value="popular">Most popular (IMDb votes)</option>
+            <option value="obscure">Hidden gems (fewest votes)</option>
+            <option value="takes">Hottest takes (me vs IMDb)</option>
+            <option value="above">I liked it more than IMDb</option>
+            <option value="below">I liked it less than IMDb</option>
+          </select>
+          <div class="seg view-seg" id="viewSeg" role="group" aria-label="Layout">
+            <button data-v="grid" class="on" title="Poster grid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="vt">Posters</span></button>
+            <button data-v="diary" title="Diary by month watched"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="vt">Diary</span></button>
+            <button data-v="tiers" title="Tier list by my rating"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h11M4 18h6"/></svg><span class="vt">Tiers</span></button>
+            <button data-v="decades" title="Shelves by release decade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h18M6 20V8M10 20V4M14 20v-9M18 20V7"/></svg><span class="vt">Decades</span></button>
+            <button data-v="genres" title="Shelves by genre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM17 14l3 3-3 3-3-3z"/></svg><span class="vt">Genres</span></button>
+            <button data-v="table" title="Sortable table"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18M3 12h18M3 19h18"/></svg><span class="vt">Table</span></button>
+          </div>
+        </div>
+        <div class="tools-row2">
+          <span class="lbl-sm">Released</span>
+          <select id="fDecade" aria-label="Release decade"><option value="">Any year</option></select>
+          <span class="lbl-sm" id="watchedLbl">Watched</span>
+          <select id="fWatched" aria-label="When I watched"><option value="">Any time</option></select>
+          <span class="lbl-sm">Length</span>
+          <select id="fLength" aria-label="Length">
+            <option value="">Any length</option>
+            <option value="short">Under 90 min</option>
+            <option value="mid">90 to 120 min</option>
+            <option value="long">Over 2 hours</option>
+            <option value="epic">Over 2.5 hours</option>
+          </select>
+          <span class="lbl-sm">IMDb</span>
+          <select id="fImdb" aria-label="IMDb score">
+            <option value="">Any score</option>
+            <option value="8">8.0 and up</option>
+            <option value="7">7.0 and up</option>
+            <option value="6">6.0 and up</option>
+            <option value="-6">Under 6.0</option>
+          </select>
+          <span class="lbl-sm" id="fTakeLbl">Me vs IMDb</span>
+          <select id="fTake" aria-label="Me versus IMDb">
+            <option value="">Any</option>
+            <option value="above">I rated it higher</option>
+            <option value="agree">We agree (within 0.5)</option>
+            <option value="below">I rated it lower</option>
           </select>
         </div>
+        <div class="svc-chips" id="svcChips"></div>
         <div class="chips" id="ratingChips"></div>
+        <div class="genre-chips" id="genreChips"></div>
       </div>
     </div>
     <div class="wrap">
-      <p class="result-line"><span id="resultCount"></span><button id="reset" hidden>Clear filters</button></p>
-      <div class="grid" id="grid"></div>
+      <div id="spotlight" hidden></div>
+      <div class="result-line"><span id="resultCount"></span><span class="active-filters" id="activeFilters"></span><button id="reset" hidden>Clear all filters</button></div>
+      <div id="view"></div>
     </div>
   </section>
 
@@ -355,86 +506,159 @@
 <script>
 (function () {
   var RATING_COLORS = { 10: 'var(--r10)', 9: 'var(--r9)', 8: 'var(--r8)', 7: 'var(--r7)', 6: 'var(--r6)', 5: 'var(--r5)' };
-  function rColor(r) { return RATING_COLORS[r] || 'var(--rlow)'; }
+  function rColor(r) { return RATING_COLORS[Math.round(r)] || 'var(--rlow)'; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) | 0; } return Math.abs(h); }
   function phStyle(id) {
     var h = hash(id) % 360;
     return 'background: linear-gradient(160deg, hsl(' + h + ' 45% 26%), hsl(' + ((h + 50) % 360) + ' 50% 10%));';
   }
-  var GROUP_LABEL = { Movie: 'Movie', Series: 'Series', Special: 'Special' };
+  function $(id) { return document.getElementById(id); }
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var MONTHS_LONG = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  function fmtDate(d) { var p = d.split('-'); return MONTHS[+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0]; }
+  function fmtMonth(ym) { var p = ym.split('-'); return MONTHS_LONG[+p[1] - 1] + ' ' + p[0]; }
+  function fmtRuntime(m) { if (!m) return ''; var h = Math.floor(m / 60), r = m % 60; return h ? h + 'h' + (r ? ' ' + r + 'm' : '') : r + 'm'; }
+  function mean(a) { return a.length ? a.reduce(function (s, v) { return s + v; }, 0) / a.length : 0; }
   function typeLabel(t) {
     if (t.type === 'TV Mini Series') return 'Mini series';
-    if (t.type === 'TV Series') return 'Series';
+    if (t.type === 'TV Series') return t.group === 'Doc' ? 'Doc series' : 'Series';
     if (t.type === 'TV Special') return 'Special';
     if (t.type === 'Short') return 'Short';
     if (t.type === 'TV Episode') return 'Episode';
-    if (t.genres.indexOf('Documentary') !== -1) return 'Doc';
+    if (t.group === 'Doc') return 'Doc';
     return 'Movie';
   }
 
-  function cardHTML(t) {
-    var poster = t.poster
+  var MY_SERVICES = ['Netflix', 'Prime Video', 'Apple TV', 'YouTube', 'YouTube Premium', 'Samsung TV Plus'];
+  var STREAM_CHECKED = null;
+  function isMine(name) { return MY_SERVICES.indexOf(name) !== -1; }
+  function wtClass(w) {
+    var c = 'wt';
+    if (w[0] === 'Netflix') c += ' netflix'; else if (w[0] === 'Prime Video') c += ' prime'; else if (isMine(w[0])) c += ' mine'; else if (w[1] === 'free') c += ' free';
+    return c;
+  }
+  function onMine(t) { return (t.where || []).some(function (w) { return isMine(w[0]); }); }
+  function isFree(t) { return (t.where || []).some(function (w) { return w[1] === 'free'; }); }
+  function whereTags(t, max) {
+    if (!t.where) return '';
+    if (!t.where.length) return '<div class="where-tags"><span class="wt none">' + (t.buy ? 'Rent or buy only' : 'Not streaming') + '</span></div>';
+    var list = t.where.slice().sort(function (a, b) { return isMine(b[0]) - isMine(a[0]); });
+    var shown = list.slice(0, max || 3);
+    return '<div class="where-tags">' + shown.map(function (w) {
+      return '<span class="' + wtClass(w) + '" title="' + esc(w[0] + (w[1] === 'free' ? ' (free)' : ' (subscription)')) + '">' + esc(w[0]) + (w[1] === 'free' ? ' · free' : '') + '</span>';
+    }).join('') + (list.length > shown.length ? '<span class="wt">+' + (list.length - shown.length) + '</span>' : '') + '</div>';
+  }
+  function matchSvc(t, key) {
+    var w = t.where;
+    if (key === 'mine') return onMine(t);
+    if (key === 'free') return isFree(t);
+    if (key === 'anysub') return !!w && w.some(function (x) { return x[1] === 'sub'; });
+    if (key === 'rentbuy') return !!w && !w.length && !!t.buy;
+    if (key === 'nowhere') return !!w && !w.length && !t.buy;
+    return !!w && w.some(function (x) { return x[0] === key; });
+  }
+  var SVC_LABEL = { mine: 'On my services', free: 'Free (with ads)', anysub: 'Any subscription', rentbuy: 'Rent or buy only', nowhere: 'Not streaming' };
+
+  var RATED = [], WANT = [], GOALS = null;
+  var DEFAULTS = { mode: 'watched', q: '', type: 'all', sort: 'recent', view: 'grid', g: [], gm: 'any', r: [], svc: [], dec: '', w: '', len: '', imdb: '', take: '' };
+  var state = JSON.parse(JSON.stringify(DEFAULTS));
+  var PAGE = 96, limit = PAGE;
+
+  /* ---------- Prediction: how much I'd probably like a watchlist title ---------- */
+  var MODEL = null;
+  function buildModel() {
+    var rows = RATED.filter(function (t) { return t.imdb; });
+    var overall = mean(rows.map(function (t) { return t.rating - t.imdb; }));
+    function shrunk(list) { var k = 3; return (list.reduce(function (s, t) { return s + t.rating - t.imdb; }, 0) + k * overall) / (list.length + k); }
+    var byG = {}, byGroup = {};
+    rows.forEach(function (t) {
+      t.genres.forEach(function (g) { (byG[g] = byG[g] || []).push(t); });
+      (byGroup[t.group] = byGroup[t.group] || []).push(t);
+    });
+    var gd = {}, grd = {};
+    Object.keys(byG).forEach(function (g) { gd[g] = shrunk(byG[g]); });
+    Object.keys(byGroup).forEach(function (g) { grd[g] = shrunk(byGroup[g]); });
+    MODEL = { overall: overall, genre: gd, group: grd, avg: mean(RATED.map(function (t) { return t.rating; })) };
+  }
+  function predict(t) {
+    var base = t.imdb || MODEL.avg;
+    var gs = t.genres.map(function (g) { return MODEL.genre[g] !== undefined ? MODEL.genre[g] : MODEL.overall; });
+    var gDelta = gs.length ? mean(gs) : MODEL.overall;
+    var grDelta = MODEL.group[t.group] !== undefined ? MODEL.group[t.group] : MODEL.overall;
+    var p = base + 0.6 * gDelta + 0.4 * grDelta;
+    return Math.max(1, Math.min(10, Math.round(p * 10) / 10));
+  }
+  function score(t) { return state.mode === 'want' ? t.pred : t.rating; }
+
+  /* ---------- Cards ---------- */
+  function posterInner(t, mini) {
+    var img = t.poster
       ? '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="" src="' + esc(t.poster) + '" onload="this.classList.add(\'loaded\')" onerror="this.remove()">'
       : '';
-    return '<a class="card" href="https://www.imdb.com/title/' + esc(t.id) + '/" target="_blank" rel="noopener" title="' + esc(t.title) + '">' +
-      '<div class="poster">' +
-        '<div class="ph" style="' + phStyle(t.id) + '">' + esc(t.title) + '<small>' + (t.year || '') + '</small></div>' +
-        poster +
-        '<span class="badge" style="background:' + rColor(t.rating) + '" aria-label="My rating ' + t.rating + ' of 10">' + t.rating + '</span>' +
+    return '<div class="ph" style="' + phStyle(t.id) + '">' + esc(t.title) + '<small>' + (t.year || '') + '</small></div>' + img;
+  }
+  function badgeHTML(t) {
+    if (t.rating) return '<span class="badge" style="background:' + rColor(t.rating) + '" aria-label="My rating ' + t.rating + ' of 10">' + t.rating + '</span>';
+    return '<span class="badge guess" style="border-color:' + rColor(t.pred) + ';color:' + rColor(t.pred) + '" title="My predicted rating, from how I rate similar titles">~' + t.pred.toFixed(1) + '</span>';
+  }
+  function cardHTML(t) {
+    var meta = t.rating ? (t.year || '') + ' · rated ' + fmtDate(t.date) : (t.year || '') + (t.runtime ? ' · ' + fmtRuntime(t.runtime) : '') + (t.imdb ? ' · IMDb ' + t.imdb.toFixed(1) : '');
+    return '<a class="card" data-id="' + esc(t.id) + '" href="https://www.imdb.com/title/' + esc(t.id) + '/" target="_blank" rel="noopener" title="' + esc(t.title) + '">' +
+      '<div class="poster">' + posterInner(t) + badgeHTML(t) +
         '<span class="type-tag">' + typeLabel(t) + '</span>' +
+        (onMine(t) ? '<span class="on-mine">On my services</span>' : '') +
         '<div class="hover">' +
-          (t.imdb ? '<div><span class="imdb">★ ' + t.imdb.toFixed(1) + '</span> on IMDb</div>' : '') +
+          (t.imdb ? '<div><span class="imdb">★ ' + t.imdb.toFixed(1) + '</span> on IMDb' + (t.rating ? '' : ' · my guess ' + t.pred.toFixed(1)) + '</div>' : '') +
           (t.directors.length ? '<div>' + esc(t.directors.slice(0, 2).join(', ')) + '</div>' : '') +
+          (t.runtime ? '<div>' + fmtRuntime(t.runtime) + (t.group === 'Series' || t.type.indexOf('TV') === 0 ? ' per episode' : '') + '</div>' : '') +
           '<div class="gen">' + esc(t.genres.slice(0, 3).join(' · ')) + '</div>' +
         '</div>' +
       '</div>' +
-      '<div class="cap"><div class="t">' + esc(t.title) + '</div><div class="m">' + (t.year || '') + ' · rated ' + fmtDate(t.date) + '</div></div>' +
+      '<div class="cap"><div class="t">' + esc(t.title) + '</div><div class="m">' + meta + '</div>' + whereTags(t, 3) + '</div>' +
     '</a>';
   }
-  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  function fmtDate(d) { var p = d.split('-'); return MONTHS[+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0]; }
-  function avg(list) { return list.reduce(function (s, t) { return s + t.rating; }, 0) / list.length; }
-
-  var DATA = [], state = { q: '', type: 'all', genre: '', sort: 'recent', ratings: [] };
-
-  function renderStats() {
-    var series = DATA.filter(function (t) { return t.group === 'Series'; });
-    var thisYear = DATA.filter(function (t) { return t.date.slice(0, 4) === '2026'; });
-    var stats = [
-      [DATA.length, 'titles rated'],
-      [avg(DATA).toFixed(1), 'my average rating'],
-      [DATA.filter(function (t) { return t.rating >= 9; }).length, 'rated 9 or 10'],
-      [series.length, 'series and mini series'],
-      [thisYear.length, 'rated in 2026']
-    ];
-    document.getElementById('stats').innerHTML = stats.map(function (s) {
-      return '<div class="stat"><div class="num">' + s[0] + '</div><div class="lbl">' + s[1] + '</div></div>';
-    }).join('');
-    var first = DATA.reduce(function (m, t) { return t.date < m ? t.date : m; }, '9999');
-    document.getElementById('sinceYear').textContent = first.slice(0, 4);
+  function miniHTML(t) {
+    return '<a class="mini" href="https://www.imdb.com/title/' + esc(t.id) + '/" target="_blank" rel="noopener" title="' + esc(t.title + (t.year ? ' (' + t.year + ')' : '') + (t.rating ? ' · ' + t.rating + '/10' : ' · my guess ' + t.pred.toFixed(1))) + '">' +
+      '<div class="poster">' + posterInner(t, true) + '</div></a>';
   }
 
+  /* ---------- Top of page ---------- */
+  function renderStats() {
+    var series = RATED.filter(function (t) { return t.group === 'Series'; });
+    var stats = [
+      [RATED.length, 'titles rated'],
+      [MODEL.avg.toFixed(1), 'my average rating'],
+      [RATED.filter(function (t) { return t.rating >= 9; }).length, 'rated 9 or 10'],
+      [series.length, 'scripted series'],
+      [WANT.length.toLocaleString(), 'on my watchlist']
+    ];
+    $('stats').innerHTML = stats.map(function (s) {
+      return '<div class="stat"><div class="num">' + s[0] + '</div><div class="lbl">' + s[1] + '</div></div>';
+    }).join('');
+    var first = RATED.reduce(function (m, t) { return t.date < m ? t.date : m; }, '9999');
+    $('sinceYear').textContent = first.slice(0, 4);
+  }
   function renderHeroWall() {
-    var withPosters = DATA.filter(function (t) { return t.poster; })
+    var withPosters = RATED.filter(function (t) { return t.poster; })
       .sort(function (a, b) { return b.rating - a.rating || (b.votes || 0) - (a.votes || 0); }).slice(0, 36);
     var cells = [];
     for (var i = 0; i < 36; i++) {
       var t = withPosters[i];
       cells.push(t ? '<div style="background-image:url(\'' + esc(t.poster) + '\')"></div>' : '<div style="' + phStyle('w' + i) + '"></div>');
     }
-    document.getElementById('heroWall').innerHTML = cells.join('');
+    $('heroWall').innerHTML = cells.join('');
   }
-
   function renderBest() {
-    var best = DATA.filter(function (t) { return t.rating >= 9; })
+    var best = RATED.filter(function (t) { return t.rating >= 9; })
       .sort(function (a, b) { return b.rating - a.rating || (b.imdb || 0) - (a.imdb || 0); });
-    document.getElementById('bestStrip').innerHTML = best.map(cardHTML).join('');
+    $('bestStrip').innerHTML = best.map(cardHTML).join('');
   }
+  function jumpToAll() { $('all').scrollIntoView({ behavior: 'smooth' }); }
 
   function renderTaste() {
     var counts = {}, max = 0;
-    DATA.forEach(function (t) { counts[t.rating] = (counts[t.rating] || 0) + 1; });
+    RATED.forEach(function (t) { counts[t.rating] = (counts[t.rating] || 0) + 1; });
     for (var k in counts) max = Math.max(max, counts[k]);
     var rows = [];
     for (var r = 10; r >= 1; r--) {
@@ -443,131 +667,515 @@
         '<span class="dist-bar"><span style="width:' + (counts[r] / max * 100) + '%;background:' + rColor(r) + '"></span></span>' +
         '<span class="v">' + counts[r] + '</span></div>');
     }
-    var dist = document.getElementById('dist');
-    dist.innerHTML = rows.join('');
-    dist.querySelectorAll('.dist-row').forEach(function (row) {
-      function go() { state.ratings = [+row.dataset.r]; syncControls(); renderGrid(); document.getElementById('all').scrollIntoView(); }
+    $('dist').innerHTML = rows.join('');
+    $('dist').querySelectorAll('.dist-row').forEach(function (row) {
+      function go() { setState({ mode: 'watched', r: [+row.dataset.r] }); jumpToAll(); }
       row.addEventListener('click', go);
       row.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
     });
 
     var byGenre = {};
-    DATA.forEach(function (t) { t.genres.forEach(function (g) { (byGenre[g] = byGenre[g] || []).push(t); }); });
+    RATED.forEach(function (t) { t.genres.forEach(function (g) { (byGenre[g] = byGenre[g] || []).push(t); }); });
     var genres = Object.keys(byGenre).filter(function (g) { return byGenre[g].length >= 5; })
-      .map(function (g) { return { g: g, n: byGenre[g].length, a: avg(byGenre[g]) }; })
+      .map(function (g) { return { g: g, n: byGenre[g].length, a: mean(byGenre[g].map(function (t) { return t.rating; })) }; })
       .sort(function (a, b) { return b.a - a.a; });
     var top = genres.slice(0, 5), bottom = genres.slice(-2).reverse();
-    document.getElementById('genres').innerHTML = top.map(function (x) {
-      return '<li><span class="name">' + esc(x.g) + '</span><span class="meta"><b>' + x.a.toFixed(1) + '</b> · ' + x.n + ' titles</span></li>';
+    $('genres').innerHTML = top.map(function (x) {
+      return '<li><a class="name" href="#all" data-g="' + esc(x.g) + '">' + esc(x.g) + '</a><span class="meta"><b>' + x.a.toFixed(1) + '</b> · ' + x.n + ' titles</span></li>';
     }).join('') + '<li style="margin-top:6px"><span class="sub">Lowest: ' + bottom.map(function (x) { return esc(x.g) + ' (' + x.a.toFixed(1) + ')'; }).join(', ') + '</span><span></span></li>';
+    $('genres').querySelectorAll('a[data-g]').forEach(function (a) {
+      a.addEventListener('click', function (e) { e.preventDefault(); setState({ mode: 'watched', g: [a.dataset.g], sort: 'mine' }); jumpToAll(); });
+    });
 
-    var takes = DATA.filter(function (t) { return t.imdb; })
+    var takes = RATED.filter(function (t) { return t.imdb; })
       .map(function (t) { return { t: t, d: t.rating - t.imdb }; })
       .sort(function (a, b) { return Math.abs(b.d) - Math.abs(a.d); }).slice(0, 6);
-    document.getElementById('takes').innerHTML = takes.map(function (x) {
+    $('takes').innerHTML = takes.map(function (x) {
       var sign = x.d > 0 ? '+' : '−';
       return '<li><span class="name">' + esc(x.t.title) + '<span class="sub">me ' + x.t.rating + ' · IMDb ' + x.t.imdb.toFixed(1) + '</span></span>' +
-        '<span class="meta" style="color:' + (x.d > 0 ? 'var(--r8)' : 'var(--rlow)') + '"><b style="color:inherit">' + sign + Math.abs(x.d).toFixed(1) + '</b></span></li>';
+        '<span class="meta ' + (x.d > 0 ? 'pos' : 'neg') + '"><b style="color:inherit">' + sign + Math.abs(x.d).toFixed(1) + '</b></span></li>';
+    }).join('');
+    renderActivity();
+  }
+
+  function monthRange(dates) {
+    var lo = dates.reduce(function (m, d) { return d < m ? d : m; }), hi = dates.reduce(function (m, d) { return d > m ? d : m; });
+    var y = +lo.slice(0, 4), m = +lo.slice(5, 7), out = [];
+    while (y < +hi.slice(0, 4) || (y === +hi.slice(0, 4) && m <= +hi.slice(5, 7))) {
+      out.push(y + '-' + (m < 10 ? '0' : '') + m); m++; if (m > 12) { m = 1; y++; }
+    }
+    return out;
+  }
+  function renderActivity() {
+    var months = monthRange(RATED.map(function (t) { return t.date; }));
+    var by = {};
+    RATED.forEach(function (t) { var k = t.date.slice(0, 7); (by[k] = by[k] || []).push(t); });
+    var max = Math.max.apply(null, months.map(function (m) { return (by[m] || []).length; }));
+    var busiest = months.slice().sort(function (a, b) { return (by[b] || []).length - (by[a] || []).length; })[0];
+    var bestMonth = months.filter(function (m) { return (by[m] || []).length >= 3; })
+      .sort(function (a, b) { return mean(by[b].map(function (t) { return t.rating; })) - mean(by[a].map(function (t) { return t.rating; })); })[0];
+    $('actBars').innerHTML = months.map(function (m) {
+      var list = by[m] || [], n = list.length;
+      var on = state.mode === 'watched' && state.w === m, dim = state.mode === 'watched' && state.w && state.w.length === 7 && !on;
+      return '<button class="act-col' + (on ? ' on' : '') + (dim ? ' dim' : '') + '" data-m="' + m + '" title="' + fmtMonth(m) + ': ' + n + ' titles' + (n ? ', average ' + mean(list.map(function (t) { return t.rating; })).toFixed(1) : '') + '">' +
+        '<span class="n">' + (n || '') + '</span><span class="bar" style="height:' + Math.max(n ? 4 : 0, n / max * 100) + '%"></span></button>';
+    }).join('');
+    $('actLabels').innerHTML = months.map(function (m) { var p = m.split('-'); return '<span>' + (p[1] === '01' ? p[0] : MONTHS[+p[1] - 1].charAt(0) + (p[1] === months[0].slice(5) && m === months[0] ? " '" + p[0].slice(2) : '')) + '</span>'; }).join('');
+    $('actSub').innerHTML = '<span>Busiest month: <b style="color:var(--ink)">' + fmtMonth(busiest) + '</b> (' + by[busiest].length + ' titles)</span>' +
+      (bestMonth ? '<span>Best month for quality: <b style="color:var(--ink)">' + fmtMonth(bestMonth) + '</b> (average ' + mean(by[bestMonth].map(function (t) { return t.rating; })).toFixed(1) + ')</span>' : '');
+    $('actBars').querySelectorAll('.act-col').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var m = b.dataset.m;
+        setState({ mode: 'watched', w: state.w === m ? '' : m, view: state.w === m ? state.view : 'diary' });
+        jumpToAll();
+      });
+    });
+  }
+
+  /* ---------- Filtering ---------- */
+  function source() { return state.mode === 'want' ? WANT : RATED; }
+  function filtered(ignore) {
+    ignore = ignore || {};
+    return source().filter(function (t) {
+      if (!ignore.type && state.type !== 'all' && t.group !== state.type) return false;
+      if (!ignore.g && state.g.length) {
+        var hit = state.gm === 'all'
+          ? state.g.every(function (g) { return t.genres.indexOf(g) !== -1; })
+          : state.g.some(function (g) { return t.genres.indexOf(g) !== -1; });
+        if (!hit) return false;
+      }
+      if (!ignore.svc && state.svc.length && !state.svc.some(function (k) { return matchSvc(t, k); })) return false;
+      if (!ignore.r && state.r.length && state.r.indexOf(Math.round(score(t))) === -1) return false;
+      if (state.dec) {
+        if (!t.year) return false;
+        if (state.dec.length === 4 && state.dec.slice(3) === 's') { if (Math.floor(t.year / 10) * 10 !== +state.dec.slice(0, 3) * 10) return false; }
+        else if (state.dec === 'pre1980') { if (t.year >= 1980) return false; }
+        else if (String(t.year) !== state.dec) return false;
+      }
+      if (state.w && t.date.slice(0, state.w.length) !== state.w) return false;
+      if (state.len) {
+        var m = t.runtime || 0;
+        if (state.len === 'short' && !(m && m < 90)) return false;
+        if (state.len === 'mid' && !(m >= 90 && m <= 120)) return false;
+        if (state.len === 'long' && !(m > 120)) return false;
+        if (state.len === 'epic' && !(m > 150)) return false;
+      }
+      if (state.imdb) {
+        var v = +state.imdb;
+        if (!t.imdb) return false;
+        if (v > 0 && t.imdb < v) return false;
+        if (v < 0 && t.imdb >= -v) return false;
+      }
+      if (state.take && t.imdb) {
+        var d = score(t) - t.imdb;
+        if (state.take === 'above' && !(d > 0.5)) return false;
+        if (state.take === 'below' && !(d < -0.5)) return false;
+        if (state.take === 'agree' && Math.abs(d) > 0.5) return false;
+      } else if (state.take) return false;
+      if (state.q) {
+        var hay = (t.title + ' ' + t.directors.join(' ') + ' ' + t.genres.join(' ') + ' ' + (t.year || '') + ' ' + typeLabel(t)).toLowerCase();
+        var words = state.q.split(/\s+/);
+        for (var i = 0; i < words.length; i++) if (hay.indexOf(words[i]) === -1) return false;
+      }
+      return true;
+    });
+  }
+  function byNum(f, dir) { return function (a, b) { var x = f(a), y = f(b); if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return dir * (y - x); }; }
+  var SORTS = {
+    recent: function (a, b) { return b.date.localeCompare(a.date) || (a.pos || 0) - (b.pos || 0); },
+    earliest: function (a, b) { return a.date.localeCompare(b.date) || (a.pos || 0) - (b.pos || 0); },
+    mine: function (a, b) { return score(b) - score(a) || (b.imdb || 0) - (a.imdb || 0); },
+    minelow: function (a, b) { return score(a) - score(b) || (a.imdb || 0) - (b.imdb || 0); },
+    imdb: byNum(function (t) { return t.imdb; }, 1),
+    newest: byNum(function (t) { return t.year; }, 1),
+    oldest: byNum(function (t) { return t.year; }, -1),
+    az: function (a, b) { return a.title.localeCompare(b.title, undefined, { sensitivity: 'base', ignorePunctuation: true }); },
+    za: function (a, b) { return b.title.localeCompare(a.title, undefined, { sensitivity: 'base', ignorePunctuation: true }); },
+    long: byNum(function (t) { return t.runtime; }, 1),
+    short: byNum(function (t) { return t.runtime; }, -1),
+    popular: byNum(function (t) { return t.votes; }, 1),
+    obscure: byNum(function (t) { return t.votes; }, -1),
+    takes: byNum(function (t) { return t.imdb ? Math.abs(score(t) - t.imdb) : null; }, 1),
+    above: byNum(function (t) { return t.imdb ? score(t) - t.imdb : null; }, 1),
+    below: byNum(function (t) { return t.imdb ? score(t) - t.imdb : null; }, -1)
+  };
+
+  /* ---------- Controls ---------- */
+  function fillSelect(sel, opts, keep) {
+    var cur = state[keep];
+    sel.innerHTML = opts.map(function (o) { return '<option value="' + esc(o[0]) + '">' + esc(o[1]) + '</option>'; }).join('');
+    sel.value = cur; if (sel.value !== cur) { sel.value = ''; }
+  }
+  function refreshOptions() {
+    var list = source();
+    var years = {}, decades = {};
+    list.forEach(function (t) { if (t.year) { years[t.year] = (years[t.year] || 0) + 1; var d = Math.floor(t.year / 10) * 10; decades[d] = (decades[d] || 0) + 1; } });
+    var decOpts = [['', 'Any year']];
+    Object.keys(decades).sort().reverse().forEach(function (d) {
+      if (+d < 1980) return;
+      decOpts.push([String(d).slice(0, 3) + 's', d + 's (' + decades[d] + ')']);
+      if (+d >= 2010) Object.keys(years).filter(function (y) { return Math.floor(y / 10) * 10 === +d; }).sort().reverse()
+        .forEach(function (y) { decOpts.push([y, '\u00a0\u00a0' + y + ' (' + years[y] + ')']); });
+    });
+    var pre = list.filter(function (t) { return t.year && t.year < 1980; }).length;
+    if (pre) decOpts.push(['pre1980', 'Before 1980 (' + pre + ')']);
+    fillSelect($('fDecade'), decOpts, 'dec');
+
+    var wy = {}, wm = {};
+    list.forEach(function (t) { wy[t.date.slice(0, 4)] = (wy[t.date.slice(0, 4)] || 0) + 1; wm[t.date.slice(0, 7)] = (wm[t.date.slice(0, 7)] || 0) + 1; });
+    var wOpts = [['', 'Any time']];
+    Object.keys(wy).sort().reverse().forEach(function (y) {
+      wOpts.push([y, 'All of ' + y + ' (' + wy[y] + ')']);
+      Object.keys(wm).filter(function (m) { return m.slice(0, 4) === y; }).sort().reverse()
+        .forEach(function (m) { wOpts.push([m, '\u00a0\u00a0' + fmtMonth(m) + ' (' + wm[m] + ')']); });
+    });
+    fillSelect($('fWatched'), wOpts, 'w');
+    $('watchedLbl').textContent = state.mode === 'want' ? 'Added' : 'Watched';
+    $('fTakeLbl').textContent = state.mode === 'want' ? 'My guess vs IMDb' : 'Me vs IMDb';
+
+    var sort = $('sort');
+    var labels = state.mode === 'want'
+      ? { recent: 'Added: newest first', earliest: 'Added: oldest first', mine: 'Best match for me', minelow: 'Worst match for me', above: 'I\'d like it more than IMDb', below: 'I\'d like it less than IMDb', takes: 'Biggest gap from IMDb' }
+      : { recent: 'Watched: newest first', earliest: 'Watched: oldest first', mine: 'My rating: high to low', minelow: 'My rating: low to high', above: 'I liked it more than IMDb', below: 'I liked it less than IMDb', takes: 'Hottest takes (me vs IMDb)' };
+    Array.prototype.forEach.call(sort.options, function (o) { if (labels[o.value]) o.textContent = labels[o.value]; });
+  }
+
+  function renderSvcChips() {
+    var box = $('svcChips');
+    if (!STREAM_CHECKED) { box.innerHTML = '<span class="chip" style="border:0;cursor:default;padding-left:0;color:var(--ink-faint)">Where to watch: availability is being looked up and appears here after the next data refresh.</span>'; return; }
+    var base = filtered({ svc: true }), counts = {};
+    function bump(k) { counts[k] = (counts[k] || 0) + 1; }
+    base.forEach(function (t) {
+      ['mine', 'free', 'anysub', 'rentbuy', 'nowhere'].forEach(function (k) { if (matchSvc(t, k)) bump(k); });
+      var names = {};
+      (t.where || []).forEach(function (w) { names[w[0]] = true; });
+      Object.keys(names).forEach(bump);
+    });
+    var others = Object.keys(counts).filter(function (k) { return !SVC_LABEL[k] && !isMine(k); }).sort(function (a, b) { return counts[b] - counts[a]; });
+    var mine = MY_SERVICES.filter(function (k) { return counts[k] || state.svc.indexOf(k) !== -1; });
+    var keys = ['mine', 'free'].concat(mine).concat(['anysub']).concat(others).concat(['rentbuy', 'nowhere']);
+    box.innerHTML = '<span class="chip" style="border:0;cursor:default;padding-left:0;color:var(--ink-faint)">Where to watch</span>' + keys.map(function (k) {
+      var on = state.svc.indexOf(k) !== -1, n = counts[k] || 0;
+      if (!n && !on) return '';
+      return '<button class="chip' + (on ? ' on' : '') + (k === 'mine' || isMine(k) ? ' mine-svc' : '') + '" data-svc="' + esc(k) + '">' + esc(SVC_LABEL[k] || k) + ' <span class="ct">' + n + '</span></button>';
     }).join('');
   }
 
-  function setupControls() {
-    var genres = {};
-    DATA.forEach(function (t) { t.genres.forEach(function (g) { genres[g] = (genres[g] || 0) + 1; }); });
-    var sel = document.getElementById('genre');
-    Object.keys(genres).sort().forEach(function (g) {
-      var o = document.createElement('option'); o.value = g; o.textContent = g + ' (' + genres[g] + ')'; sel.appendChild(o);
-    });
-    var present = {};
-    DATA.forEach(function (t) { present[t.rating] = true; });
+  function renderChips() {
+    renderSvcChips();
+    var present = {}, base = filtered({ r: true });
+    base.forEach(function (t) { var k = Math.round(score(t)); present[k] = (present[k] || 0) + 1; });
     var chips = [];
-    for (var r = 10; r >= 1; r--) if (present[r]) chips.push('<button class="chip" data-r="' + r + '"><span class="dot" style="background:' + rColor(r) + '"></span>' + r + '</button>');
-    var chipBox = document.getElementById('ratingChips');
-    chipBox.innerHTML = '<span class="chip" style="border:0;cursor:default;padding-left:0;color:var(--ink-faint)">My rating</span>' + chips.join('');
-    chipBox.querySelectorAll('button').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var r = +b.dataset.r, i = state.ratings.indexOf(r);
-        if (i === -1) state.ratings.push(r); else state.ratings.splice(i, 1);
-        syncControls(); renderGrid();
-      });
+    for (var r = 10; r >= 1; r--) if (present[r] || state.r.indexOf(r) !== -1) chips.push('<button class="chip' + (state.r.indexOf(r) !== -1 ? ' on' : '') + '" data-r="' + r + '"><span class="dot" style="background:' + rColor(r) + '"></span>' + r + ' <span class="ct">' + (present[r] || 0) + '</span></button>');
+    $('ratingChips').innerHTML = '<span class="chip" style="border:0;cursor:default;padding-left:0;color:var(--ink-faint)">' + (state.mode === 'want' ? 'My predicted rating' : 'My rating') + '</span>' + chips.join('');
+
+    var gc = {}, gbase = filtered({ g: true });
+    gbase.forEach(function (t) { t.genres.forEach(function (g) { gc[g] = (gc[g] || 0) + 1; }); });
+    source().forEach(function (t) { t.genres.forEach(function (g) { if (!(g in gc)) gc[g] = 0; }); });
+    var names = Object.keys(gc).sort(function (a, b) { return (state.g.indexOf(b) !== -1) - (state.g.indexOf(a) !== -1) || gc[b] - gc[a] || a.localeCompare(b); });
+    $('genreChips').innerHTML = '<span class="chip" style="border:0;cursor:default;padding-left:0;color:var(--ink-faint)">Genres</span>' +
+      (state.g.length > 1 ? '<span class="match"><button data-gm="any" class="' + (state.gm === 'any' ? 'on' : '') + '">any</button><button data-gm="all" class="' + (state.gm === 'all' ? 'on' : '') + '">all</button></span>' : '') +
+      names.map(function (g) { return '<button class="chip' + (state.g.indexOf(g) !== -1 ? ' on' : '') + '" data-g="' + esc(g) + '"' + (gc[g] || state.g.indexOf(g) !== -1 ? '' : ' disabled style="opacity:.35"') + '>' + esc(g) + ' <span class="ct">' + gc[g] + '</span></button>'; }).join('');
+  }
+
+  function activeLabels() {
+    var out = [];
+    if (state.q) out.push(['q', '"' + state.q + '"']);
+    if (state.type !== 'all') out.push(['type', { Movie: 'Movies', Series: 'Series', Doc: 'Docs', Special: 'Specials' }[state.type]]);
+    state.g.forEach(function (g) { out.push(['g:' + g, g]); });
+    state.svc.forEach(function (k) { out.push(['svc:' + k, SVC_LABEL[k] || k]); });
+    if (state.r.length) out.push(['r', (state.mode === 'want' ? 'Guess ' : 'Rated ') + state.r.slice().sort(function (a, b) { return b - a; }).join(', ')]);
+    if (state.dec) out.push(['dec', state.dec === 'pre1980' ? 'Before 1980' : (state.dec.slice(3) === 's' ? state.dec.slice(0, 3) + '0s' : state.dec)]);
+    if (state.w) out.push(['w', (state.mode === 'want' ? 'Added ' : 'Watched ') + (state.w.length === 7 ? fmtMonth(state.w) : state.w)]);
+    if (state.len) out.push(['len', $('fLength').selectedOptions[0].textContent]);
+    if (state.imdb) out.push(['imdb', 'IMDb ' + $('fImdb').selectedOptions[0].textContent.toLowerCase()]);
+    if (state.take) out.push(['take', $('fTake').selectedOptions[0].textContent]);
+    return out;
+  }
+  function clearOne(key) {
+    if (key.indexOf('svc:') === 0) { var sv = key.slice(4); setState({ svc: state.svc.filter(function (x) { return x !== sv; }) }); return; }
+    if (key.indexOf('g:') === 0) { var g = key.slice(2); setState({ g: state.g.filter(function (x) { return x !== g; }) }); return; }
+    var patch = {}; patch[key] = DEFAULTS[key]; if (key === 'q') $('q').value = ''; setState(patch);
+  }
+
+  /* ---------- URL state ---------- */
+  function writeURL() {
+    var p = new URLSearchParams();
+    Object.keys(DEFAULTS).forEach(function (k) {
+      var v = state[k], d = DEFAULTS[k];
+      if (Array.isArray(v)) { if (v.length) p.set(k, v.join(',')); }
+      else if (v !== d) p.set(k, v);
     });
-    document.getElementById('q').addEventListener('input', function (e) { state.q = e.target.value.trim().toLowerCase(); renderGrid(); });
-    sel.addEventListener('change', function () { state.genre = sel.value; renderGrid(); });
-    document.getElementById('sort').addEventListener('change', function (e) { state.sort = e.target.value; renderGrid(); });
-    document.querySelectorAll('#typeSeg button').forEach(function (b) {
-      b.addEventListener('click', function () { state.type = b.dataset.v; syncControls(); renderGrid(); });
+    var qs = p.toString();
+    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+  }
+  function readURL() {
+    var p = new URLSearchParams(location.search);
+    Object.keys(DEFAULTS).forEach(function (k) {
+      if (!p.has(k)) return;
+      if (Array.isArray(DEFAULTS[k])) state[k] = p.get(k).split(',').filter(Boolean).map(function (x) { return k === 'r' ? +x : x; });
+      else state[k] = p.get(k);
     });
-    document.getElementById('reset').addEventListener('click', function () {
-      state = { q: '', type: 'all', genre: '', sort: state.sort, ratings: [] };
-      document.getElementById('q').value = ''; sel.value = '';
-      syncControls(); renderGrid();
-    });
+  }
+
+  function setState(patch, keepLimit) {
+    var modeChanged = patch.mode && patch.mode !== state.mode;
+    Object.keys(patch).forEach(function (k) { state[k] = patch[k]; });
+    if (modeChanged) { state.r = []; state.w = ''; }
+    if (!keepLimit) limit = PAGE;
+    render();
   }
 
   function syncControls() {
     document.querySelectorAll('#typeSeg button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === state.type); });
-    document.querySelectorAll('#ratingChips button').forEach(function (b) { b.classList.toggle('on', state.ratings.indexOf(+b.dataset.r) !== -1); });
+    document.querySelectorAll('#viewSeg button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === state.view); });
+    document.querySelectorAll('#modeSeg button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === state.mode); });
+    $('sort').value = state.sort; $('fLength').value = state.len; $('fImdb').value = state.imdb; $('fTake').value = state.take;
+    if ($('q').value.trim().toLowerCase() !== state.q) $('q').value = state.q;
+    $('allTitle').textContent = state.mode === 'want' ? 'Everything I want to watch' : 'Everything I\'ve rated';
+    $('allDek').textContent = state.mode === 'want'
+      ? 'My IMDb watchlist, minus what I\'ve already rated. The ~ score is a guess at what I\'d rate it, from how I rate similar genres and types versus IMDb.'
+      : 'Filter any way you like, then switch how it\'s laid out. The link updates, so any view can be shared.';
   }
 
-  var SORTS = {
-    recent: function (a, b) { return b.date.localeCompare(a.date); },
-    mine: function (a, b) { return b.rating - a.rating || (b.imdb || 0) - (a.imdb || 0); },
-    imdb: function (a, b) { return (b.imdb || 0) - (a.imdb || 0); },
-    newest: function (a, b) { return (b.year || 0) - (a.year || 0); },
-    oldest: function (a, b) { return (a.year || 0) - (b.year || 0); },
-    takes: function (a, b) { return Math.abs(b.rating - (b.imdb || b.rating)) - Math.abs(a.rating - (a.imdb || a.rating)); },
-    az: function (a, b) { return a.title.localeCompare(b.title); }
-  };
+  /* ---------- Views ---------- */
+  function moreButton(shown, total) {
+    return shown < total ? '<div style="text-align:center;margin:28px 0"><button class="btn" id="more">Show ' + Math.min(PAGE * 2, total - shown) + ' more · ' + (total - shown) + ' left</button></div>' : '';
+  }
+  function groupStats(list) {
+    var s = mean(list.map(score));
+    return '<b>' + list.length + '</b> title' + (list.length === 1 ? '' : 's') + ' · ' + (state.mode === 'want' ? 'average guess ' : 'average ') + '<b>' + s.toFixed(1) + '</b>';
+  }
+  function groupBy(list, keyFn) {
+    var groups = [], idx = {};
+    list.forEach(function (t) { var k = keyFn(t); if (!(k in idx)) { idx[k] = groups.length; groups.push({ k: k, items: [] }); } groups[idx[k]].items.push(t); });
+    return groups;
+  }
+  function renderGroupedGrid(groups, title) {
+    var html = '', shown = 0, total = groups.reduce(function (s, g) { return s + g.items.length; }, 0);
+    for (var i = 0; i < groups.length && shown < limit; i++) {
+      var items = groups[i].items.slice(0, limit - shown); shown += items.length;
+      html += '<div class="group"><div class="group-head"><h3 class="serif">' + esc(title(groups[i].k)) + '</h3><span class="gm">' + groupStats(groups[i].items) + '</span></div>' +
+        '<div class="grid">' + items.map(cardHTML).join('') + '</div></div>';
+    }
+    return html + moreButton(shown, total);
+  }
+  function renderShelves(groups, title) {
+    return groups.map(function (g) {
+      return '<div class="group"><div class="group-head"><h3 class="serif">' + esc(title(g.k)) + '</h3><span class="gm">' + groupStats(g.items) + '</span></div>' +
+        '<div class="strip">' + g.items.slice(0, 40).map(cardHTML).join('') + (g.items.length > 40 ? '<div class="empty" style="padding:0;align-self:center">+' + (g.items.length - 40) + ' more. Pick this ' + 'filter to see them all.</div>' : '') + '</div></div>';
+    }).join('');
+  }
+  var TABLE_COLS = [
+    ['', null], ['Title', 'az'], ['Type', null], ['Released', 'newest'], [null, 'recent'], [null, 'mine'], ['IMDb', 'imdb'], ['Gap', 'takes'], ['Length', 'long'], ['Votes', 'popular'], ['Where to watch', null], ['Genres', null]
+  ];
+  var OPPOSITE = { az: 'za', za: 'az', newest: 'oldest', oldest: 'newest', recent: 'earliest', earliest: 'recent', mine: 'minelow', minelow: 'mine', long: 'short', short: 'long', popular: 'obscure', obscure: 'popular', takes: 'above', above: 'below', below: 'takes', imdb: 'imdb' };
+  function renderTable(list) {
+    var shown = list.slice(0, limit * 3);
+    var head = TABLE_COLS.map(function (c) {
+      var name = c[0];
+      if (c[1] === 'recent') name = state.mode === 'want' ? 'Added' : 'Watched';
+      if (c[1] === 'mine') name = state.mode === 'want' ? 'My guess' : 'Me';
+      var sorted = c[1] && (state.sort === c[1] || OPPOSITE[c[1]] === state.sort && c[1] !== 'imdb' && c[1] !== 'takes' || (c[1] === 'takes' && (state.sort === 'above' || state.sort === 'below')));
+      var arrow = sorted ? (state.sort === c[1] ? ' ↓' : ' ↑') : '';
+      return '<th' + (c[1] ? ' data-sort="' + c[1] + '"' : '') + (sorted ? ' class="sorted"' : '') + '>' + name + arrow + '</th>';
+    }).join('');
+    var rows = shown.map(function (t) {
+      var d = t.imdb ? score(t) - t.imdb : null;
+      return '<tr><td>' + (t.poster ? '<img class="thumb" loading="lazy" referrerpolicy="no-referrer" alt="" src="' + esc(t.poster) + '">' : '<div class="thumb" style="' + phStyle(t.id) + '"></div>') + '</td>' +
+        '<td class="tname"><a href="https://www.imdb.com/title/' + esc(t.id) + '/" target="_blank" rel="noopener">' + esc(t.title) + '</a><div style="color:var(--ink-faint);font-size:12px">' + esc(t.directors.slice(0, 2).join(', ')) + '</div></td>' +
+        '<td>' + typeLabel(t) + '</td><td class="num">' + (t.year || '') + '</td><td class="num">' + fmtDate(t.date) + '</td>' +
+        '<td><span class="pill" style="background:' + rColor(score(t)) + '">' + (t.rating || '~' + t.pred.toFixed(1)) + '</span></td>' +
+        '<td class="num">' + (t.imdb ? t.imdb.toFixed(1) : '') + '</td>' +
+        '<td class="num ' + (d > 0 ? 'pos' : d < 0 ? 'neg' : '') + '">' + (d == null ? '' : (d > 0 ? '+' : d < 0 ? '−' : '') + Math.abs(d).toFixed(1)) + '</td>' +
+        '<td class="num">' + fmtRuntime(t.runtime) + '</td><td class="num">' + (t.votes ? t.votes.toLocaleString() : '') + '</td>' +
+        '<td style="min-width:170px">' + whereTags(t, 4) + '</td>' +
+        '<td style="color:var(--ink-faint)">' + esc(t.genres.join(', ')) + '</td></tr>';
+    }).join('');
+    return '<div class="table-wrap"><table class="list"><thead><tr>' + head + '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      (shown.length < list.length ? '<div style="text-align:center;margin:28px 0"><button class="btn" id="more">Show more rows · ' + (list.length - shown.length) + ' left</button></div>' : '');
+  }
 
-  function renderGrid() {
-    var list = DATA.filter(function (t) {
-      if (state.type !== 'all' && t.group !== state.type) return false;
-      if (state.genre && t.genres.indexOf(state.genre) === -1) return false;
-      if (state.ratings.length && state.ratings.indexOf(t.rating) === -1) return false;
-      if (state.q) {
-        var hay = (t.title + ' ' + t.directors.join(' ') + ' ' + t.genres.join(' ') + ' ' + (t.year || '')).toLowerCase();
-        if (hay.indexOf(state.q) === -1) return false;
+  function renderView(list) {
+    var v = state.view, el = $('view');
+    if (!list.length) { el.innerHTML = '<div class="empty">Nothing matches. Try removing a filter.</div>'; return; }
+    if (v === 'grid') {
+      el.innerHTML = '<div class="grid">' + list.slice(0, limit).map(cardHTML).join('') + '</div>' + moreButton(Math.min(limit, list.length), list.length);
+    } else if (v === 'diary') {
+      var dl = list.slice().sort(state.sort === 'earliest' ? SORTS.earliest : function (a, b) { return b.date.slice(0, 7).localeCompare(a.date.slice(0, 7)) || SORTS[state.sort === 'recent' ? 'recent' : state.sort](a, b); });
+      el.innerHTML = renderGroupedGrid(groupBy(dl, function (t) { return t.date.slice(0, 7); }), fmtMonth);
+    } else if (v === 'tiers') {
+      var tiers = {};
+      list.forEach(function (t) { var k = Math.round(score(t)); (tiers[k] = tiers[k] || []).push(t); });
+      var NAMES = { 10: 'Perfect', 9: 'Amazing', 8: 'Great', 7: 'Good', 6: 'Fine', 5: 'Meh', 4: 'Bad', 3: 'Awful', 2: 'Awful', 1: 'Awful' };
+      var html = '';
+      for (var r = 10; r >= 1; r--) {
+        if (!tiers[r]) continue;
+        html += '<div class="tier"><div class="tier-label" style="background:' + rColor(r) + '">' + r + '<small>' + NAMES[r] + ' · ' + tiers[r].length + '</small></div><div class="tier-row">' + tiers[r].map(miniHTML).join('') + '</div></div>';
       }
-      return true;
-    }).sort(SORTS[state.sort]);
-    var grid = document.getElementById('grid');
-    grid.innerHTML = list.length ? list.map(cardHTML).join('') : '<div class="empty">Nothing matches. Try clearing a filter.</div>';
-    var filtered = state.q || state.type !== 'all' || state.genre || state.ratings.length;
-    document.getElementById('resultCount').textContent = list.length + ' of ' + DATA.length + ' titles' +
-      (list.length ? ' · average ' + avg(list).toFixed(1) : '');
-    document.getElementById('reset').hidden = !filtered;
+      el.innerHTML = '<p class="lbl-sm" style="margin:0 0 12px">' + (state.mode === 'want' ? 'Grouped by my predicted rating. ' : '') + 'Within each tier, order follows the sort you picked. Hover a poster for its title.</p>' + html;
+    } else if (v === 'decades') {
+      var dg = groupBy(list.filter(function (t) { return t.year; }), function (t) { return Math.floor(t.year / 10) * 10; }).sort(function (a, b) { return b.k - a.k; });
+      el.innerHTML = renderShelves(dg, function (k) { return k + 's'; });
+    } else if (v === 'genres') {
+      var gm = {};
+      list.forEach(function (t) { t.genres.forEach(function (g) { (gm[g] = gm[g] || []).push(t); }); });
+      var gg = Object.keys(gm).map(function (g) { return { k: g, items: gm[g] }; })
+        .sort(function (a, b) { return mean(b.items.map(score)) - mean(a.items.map(score)); })
+        .filter(function (g) { return g.items.length >= 2 || Object.keys(gm).length < 8; });
+      el.innerHTML = '<p class="lbl-sm" style="margin:0 0 12px">Genres ordered by my ' + (state.mode === 'want' ? 'predicted ' : '') + 'average, best first. A title shows up in each of its genres.</p>' + renderShelves(gg, function (k) { return k; });
+    } else {
+      el.innerHTML = renderTable(list);
+      el.querySelectorAll('th[data-sort]').forEach(function (th) {
+        th.addEventListener('click', function () { var s = th.dataset.sort; setState({ sort: state.sort === s ? (OPPOSITE[s] || s) : s }, true); });
+      });
+    }
+    var more = $('more');
+    if (more) more.addEventListener('click', function () { limit += PAGE * 2; render(true); });
+  }
+
+  function render() {
+    syncControls();
+    refreshOptions();
+    renderChips();
+    var list = filtered().sort(SORTS[state.sort] || SORTS.recent);
+    var total = source().length;
+    var avgS = list.length ? mean(list.map(score)).toFixed(1) : '';
+    $('resultCount').textContent = list.length.toLocaleString() + ' of ' + total.toLocaleString() + ' titles' +
+      (list.length ? (state.mode === 'want' ? ' · average guess ' : ' · my average ') + avgS : '') +
+      (list.length && list.some(function (t) { return t.imdb; }) ? ' · IMDb average ' + mean(list.filter(function (t) { return t.imdb; }).map(function (t) { return t.imdb; })).toFixed(1) : '');
+    if (STREAM_CHECKED) {
+      var onm = list.filter(onMine).length;
+      $('resultCount').textContent += ' · ' + onm + ' on my services';
+    }
+    var labels = activeLabels();
+    $('activeFilters').innerHTML = labels.map(function (l) { return '<button class="af" data-k="' + esc(l[0]) + '">' + esc(l[1]) + '</button>'; }).join('');
+    $('activeFilters').querySelectorAll('.af').forEach(function (b) { b.addEventListener('click', function () { clearOne(b.dataset.k); }); });
+    $('reset').hidden = !labels.length;
+    renderView(list);
+    if (state.mode === 'watched' || !state.w) renderActivityHighlight();
+    writeURL();
+  }
+  function renderActivityHighlight() {
+    document.querySelectorAll('#actBars .act-col').forEach(function (b) {
+      var on = state.mode === 'watched' && state.w === b.dataset.m;
+      b.classList.toggle('on', on);
+      b.classList.toggle('dim', state.mode === 'watched' && state.w.length === 7 && !on);
+    });
+  }
+
+  function surprise() {
+    var pool = filtered();
+    if (!pool.length) pool = source();
+    var good = pool.filter(function (t) { return score(t) >= 7.5; });
+    if (good.length >= 3) pool = good;
+    var t = pool[Math.floor(Math.random() * pool.length)];
+    var why = state.mode === 'want'
+      ? 'From my watchlist. I\'d probably give it a <b>' + t.pred.toFixed(1) + '</b>' + (t.imdb ? ' (IMDb ' + t.imdb.toFixed(1) + ')' : '') + '.'
+      : 'I gave it a <b>' + t.rating + '</b> on ' + fmtDate(t.date) + '. Worth a rewatch?';
+    var jw = t.jw ? 'https://www.justwatch.com' + t.jw : 'https://www.justwatch.com/us/search?q=' + encodeURIComponent(t.title);
+    $('spotlight').innerHTML = '<div class="spot">' +
+      '<a class="spot-poster" href="https://www.imdb.com/title/' + esc(t.id) + '/" target="_blank" rel="noopener"><div class="poster">' + posterInner(t) + '</div></a>' +
+      '<div class="spot-body"><div class="eyebrow">Tonight\'s pick' + (labelsText() ? ' · from ' + esc(labelsText()) : '') + '</div>' +
+      '<h3 class="serif">' + esc(t.title) + '</h3>' +
+      '<div class="spot-meta">' + [t.year, typeLabel(t), fmtRuntime(t.runtime), t.genres.join(', ')].filter(Boolean).map(esc).join(' · ') + '</div>' +
+      (t.directors.length ? '<div class="spot-meta">Directed by ' + esc(t.directors.join(', ')) + '</div>' : '') +
+      '<p>' + why + '</p>' + (t.where ? '<div style="margin:-4px 0 14px">' + whereTags(t, 8) + '</div>' : '') +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn accent" id="again">🎲 Another one</button><a class="btn" href="' + jw + '" target="_blank" rel="noopener">Where to watch ↗</a><a class="btn" href="https://www.imdb.com/title/' + esc(t.id) + '/" target="_blank" rel="noopener">IMDb ↗</a><button class="btn" id="spotClose">Close</button></div>' +
+      '</div></div>';
+    $('spotlight').hidden = false;
+    $('again').addEventListener('click', surprise);
+    $('spotClose').addEventListener('click', function () { $('spotlight').hidden = true; });
+    $('spotlight').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  function labelsText() { return activeLabels().map(function (l) { return l[1]; }).join(', '); }
+
+  function setupControls() {
+    var debounce;
+    $('q').addEventListener('input', function (e) { clearTimeout(debounce); var v = e.target.value.trim().toLowerCase(); debounce = setTimeout(function () { setState({ q: v }); }, 120); });
+    $('sort').addEventListener('change', function (e) { setState({ sort: e.target.value }); });
+    $('fDecade').addEventListener('change', function (e) { setState({ dec: e.target.value }); });
+    $('fWatched').addEventListener('change', function (e) { setState({ w: e.target.value }); });
+    $('fLength').addEventListener('change', function (e) { setState({ len: e.target.value }); });
+    $('fImdb').addEventListener('change', function (e) { setState({ imdb: e.target.value }); });
+    $('fTake').addEventListener('change', function (e) { setState({ take: e.target.value }); });
+    document.querySelectorAll('#typeSeg button').forEach(function (b) { b.addEventListener('click', function () { setState({ type: b.dataset.v }); }); });
+    document.querySelectorAll('#viewSeg button').forEach(function (b) { b.addEventListener('click', function () { setState({ view: b.dataset.v }); }); });
+    document.querySelectorAll('#modeSeg button').forEach(function (b) { b.addEventListener('click', function () { setState({ mode: b.dataset.v }); }); });
+    $('ratingChips').addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-r]'); if (!b) return;
+      var r = +b.dataset.r, next = state.r.slice(), i = next.indexOf(r);
+      if (i === -1) next.push(r); else next.splice(i, 1);
+      setState({ r: next });
+    });
+    $('svcChips').addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-svc]'); if (!b) return;
+      var k = b.dataset.svc, next = state.svc.slice(), i = next.indexOf(k);
+      if (i === -1) next.push(k); else next.splice(i, 1);
+      setState({ svc: next });
+    });
+    $('genreChips').addEventListener('click', function (e) {
+      var m = e.target.closest('button[data-gm]'); if (m) { setState({ gm: m.dataset.gm }); return; }
+      var b = e.target.closest('button[data-g]'); if (!b) return;
+      var g = b.dataset.g, next = state.g.slice(), i = next.indexOf(g);
+      if (i === -1) next.push(g); else next.splice(i, 1);
+      setState({ g: next });
+    });
+    $('reset').addEventListener('click', function () {
+      var keep = { mode: state.mode, sort: state.sort, view: state.view };
+      state = JSON.parse(JSON.stringify(DEFAULTS)); state.mode = keep.mode; state.sort = keep.sort; state.view = keep.view;
+      $('q').value = ''; limit = PAGE; render();
+    });
+    $('surprise').addEventListener('click', surprise);
+    document.querySelectorAll('a[data-mode]').forEach(function (a) {
+      a.addEventListener('click', function (e) { e.preventDefault(); setState({ mode: a.dataset.mode }); jumpToAll(); });
+    });
   }
 
   function svcClass(name) { return name === 'Netflix' ? 'netflix' : name === 'Prime Video' ? 'prime' : ''; }
   function renderNext(w, mode) {
-    document.getElementById('goals').innerHTML = w.goals.map(function (g, i) {
+    $('goals').innerHTML = w.goals.map(function (g, i) {
       return '<div class="goal"><div class="gn">GOAL ' + (i + 1) + '</div><p>' + esc(g) + '</p></div>';
     }).join('');
-    document.getElementById('services').innerHTML = '<span style="color:var(--ink-faint);font-size:13px;margin-right:4px">My services:</span>' +
+    $('services').innerHTML = '<span style="color:var(--ink-faint);font-size:13px;margin-right:4px">My services:</span>' +
       w.services.map(function (s) { return '<span class="svc ' + svcClass(s) + '">' + esc(s) + '</span>'; }).join('');
     var total = 0, mine = 0;
-    document.getElementById('upnext').innerHTML = w.categories.map(function (c) {
+    var byTitle = {};
+    RATED.concat(WANT).forEach(function (t) { if (t.where) byTitle[t.title.toLowerCase()] = t; });
+    w.categories.forEach(function (c) { c.items.forEach(function (it) {
+      var hit = byTitle[it.title.replace(/\s*\(.*\)$/, '').toLowerCase()];
+      if (hit) { it.on = hit.where.filter(function (x) { return isMine(x[0]); }).map(function (x) { return x[0]; }); it.live = hit; if (!it.on.length && hit.where.length) it.elsewhere = hit.where[0][0]; }
+    }); });
+    $('upnext').innerHTML = w.categories.map(function (c) {
       var items = c.items.filter(function (it) { total++; if (it.on.length) mine++; return mode === 'all' || it.on.length; });
       if (!items.length) return '';
       return '<div class="panel cat"><h3>' + esc(c.name) + '</h3><ul class="todo">' + items.map(function (it) {
         var where = it.on.map(function (s) { return '<span class="svc ' + svcClass(s) + '">' + esc(s) + '</span>'; }).join('');
         if (!it.on.length && it.elsewhere) where = '<span class="svc off">' + esc(it.elsewhere) + '</span>';
-        var jw = 'https://www.justwatch.com/us/search?q=' + encodeURIComponent(it.title.replace(/\s*\(.*\)$/, ''));
+        var jw = it.live && it.live.jw ? 'https://www.justwatch.com' + it.live.jw : 'https://www.justwatch.com/us/search?q=' + encodeURIComponent(it.title.replace(/\s*\(.*\)$/, ''));
         return '<li><span class="tt">' + esc(it.title) + '</span><span class="bc">like ' + esc(it.because) + ' · ' + esc(it.kind) + '</span>' +
           '<span class="where">' + where + '<a href="' + jw + '" target="_blank" rel="noopener">where to watch ↗</a></span></li>';
       }).join('') + '</ul></div>';
     }).join('');
-    document.getElementById('nextNote').textContent = mine + ' of ' + total + ' are included with Netflix or Prime Video (originals and long-running licenses, checked ' +
-      fmtDate(w.checked) + '). A grey tag means it lives on a service I don\'t have. Movies move between services often, so their links check live.';
+    $('nextNote').textContent = mine + ' of ' + total + ' are on one of my services. ' + (STREAM_CHECKED
+      ? 'Titles that are on my IMDb watchlist use live JustWatch data (checked ' + fmtDate(STREAM_CHECKED) + '); the rest were checked by hand on ' + fmtDate(w.checked) + '.'
+      : 'Checked by hand on ' + fmtDate(w.checked) + ' (originals and long-running licenses only).') + ' A grey tag means it lives on a service I don\'t have.';
   }
 
   Promise.all([
     fetch('data.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
-    fetch('watchlist.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return null; })
+    fetch('goals.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return null; })
   ]).then(function (res) {
-    DATA = res[0].titles;
-    document.getElementById('updated').textContent = 'Last rating: ' + fmtDate(res[0].updated);
-    renderStats(); renderHeroWall(); renderBest(); renderTaste(); setupControls(); renderGrid();
+    RATED = res[0].titles; WANT = res[0].want || [];
+    STREAM_CHECKED = res[0].streaming_checked || null;
+    if (STREAM_CHECKED) $('updated').setAttribute('data-stream', STREAM_CHECKED);
+    buildModel();
+    WANT.forEach(function (t) { t.pred = predict(t); });
+    $('modeWatched').textContent = 'I\'ve watched · ' + RATED.length;
+    $('modeWant').textContent = 'Want to watch · ' + WANT.length.toLocaleString();
+    $('updated').textContent = 'Last rating: ' + fmtDate(res[0].updated) + (STREAM_CHECKED ? ' · Streaming info from JustWatch (US), checked ' + fmtDate(STREAM_CHECKED) : '');
+    readURL();
+    renderStats(); renderHeroWall(); renderBest(); renderTaste(); setupControls(); render();
     if (res[1]) {
       var mode = 'all';
       renderNext(res[1], mode);
@@ -579,10 +1187,11 @@
         });
       });
     } else {
-      document.getElementById('next').hidden = true;
+      $('next').hidden = true;
     }
-  }).catch(function () {
-    document.getElementById('grid').innerHTML = '<div class="empty">Couldn\'t load the ratings. Refresh to try again.</div>';
+  }).catch(function (err) {
+    console.error(err);
+    $('view').innerHTML = '<div class="empty">Couldn\'t load the ratings. Refresh to try again.</div>';
   });
 })();
 </script>
