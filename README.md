@@ -120,3 +120,7 @@ Not linked from the main nav bar, direct-URL-only — a personal, whimsical piec
 ## Working with Claude Code
 
 This repo has a `CLAUDE.md` file with the design system, data schemas, and conventions Claude Code should follow automatically. Keep it updated when you add pages, change the schema, or change the design system — see the instructions inside `CLAUDE.md` itself.
+
+### Updating /imdb
+
+Export your ratings and watchlist on IMDb, then upload the files (any name) to `imdb/inbox/` at https://github.com/avikravi/avikravi.github.io/upload/master/imdb/inbox and commit. A GitHub Action sorts them, rebuilds the page with posters and streaming info, and commits the result (about 40 minutes for streaming).

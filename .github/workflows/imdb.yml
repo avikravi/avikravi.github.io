@@ -1,7 +1,8 @@
 name: Update IMDb ratings page
 
 # Rebuilds imdb/data.json (adds posters) whenever a new IMDb export is committed
-# as imdb/ratings.csv, or on demand. No secrets: posters come from IMDb's public
+# as imdb/ratings.csv / watchlist.csv or uploaded to imdb/inbox/ (any name, sorted by
+# scripts/imdb_inbox.py), or on demand. No secrets: posters come from IMDb's public
 # title-suggestion endpoint; streaming availability from JustWatch's public API.
 # Also runs weekly so "where to watch" stays current.
 on:
@@ -10,6 +11,8 @@ on:
     paths:
       - imdb/ratings.csv
       - imdb/watchlist.csv
+      - imdb/inbox/**
+      - "!imdb/inbox/README.md"
       - scripts/imdb_build.py
   schedule:
     - cron: "41 9 * * 1"   # Mondays: refresh streaming availability
@@ -32,19 +35,22 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Sort exports dropped in imdb/inbox
+        run: python scripts/imdb_inbox.py
+
       - name: Build imdb/data.json
         run: python scripts/imdb_build.py
 
-      - name: Commit data.json if it changed
+      - name: Commit page data if it changed
         run: |
-          if git diff --quiet -- imdb/data.json; then
+          if [ -z "$(git status --porcelain -- imdb)" ]; then
             echo "No changes to imdb/data.json."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add imdb/data.json
-          git commit --quiet -m "Update IMDb page data (posters)"
+          git add -A imdb
+          git commit --quiet -m "Update IMDb page data"
           git pull --quiet --rebase
           git push --quiet
-          echo "Committed imdb/data.json."
+          echo "Committed IMDb page data."
