@@ -335,6 +335,118 @@
   .poster .on-mine { position: absolute; bottom: 9px; left: 9px; z-index: 3; font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; background: rgba(125,216,125,0.92); color: #06210a; padding: 3px 7px; border-radius: 6px; }
   .card:hover .on-mine { opacity: 0; }
   .stream-note { color: var(--ink-faint); font-size: 12px; margin-left: auto; }
+
+  /* Desktop: label + select pairs */
+  .fld { display: inline-flex; align-items: center; gap: 8px; }
+  .mbar, .tabbar, .sheet-head, .sheet-foot, .scrim { display: none; }
+
+  /* ---------- Phone layout ---------- */
+  @media (max-width: 760px) {
+    body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); font-size: 14.5px; }
+    .wrap { padding: 0 16px; }
+    .topbar .wrap { height: 52px; }
+    .topnav, .home-link { display: none; }
+    .hero-wall { height: 360px; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+    .hero-inner { padding-top: 34px; padding-bottom: 22px; }
+    .hero h1 { font-size: 44px; margin: 8px 0 10px; }
+    .hero p.dek { font-size: 15px; }
+    .stats { display: flex; overflow-x: auto; gap: 8px; margin: 22px -16px 0; padding: 0 16px 4px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .stats::-webkit-scrollbar { display: none; }
+    .stat { flex: 0 0 auto; min-width: 118px; padding: 12px 14px; scroll-snap-align: start; }
+    .stat .num { font-size: 24px; }
+    section { padding: 34px 0 4px; }
+    .sec-head { margin-bottom: 14px; }
+    .sec-head h2 { font-size: 30px; }
+    .strip { grid-auto-columns: 132px; gap: 12px; margin: 0 -16px; padding: 0 16px 6px; scrollbar-width: none; }
+    .strip::-webkit-scrollbar { display: none; }
+    .insights { gap: 12px; }
+    .panel { padding: 16px; }
+    .act-bars { height: 96px; gap: 2px; }
+    .act-col .n { font-size: 9px; }
+
+    /* Explorer header */
+    #all .sec-head { flex-direction: column; align-items: stretch; gap: 10px; }
+    #all .sec-head > div { width: 100%; }
+    #surprise { display: none; }
+    .mode-seg { display: flex; width: 100%; }
+    .mode-seg button { flex: 1; font-size: 13.5px; padding: 9px 8px; }
+    #allDek { font-size: 13px; }
+
+    /* Compact sticky search + filters bar */
+    .mbar { display: flex; gap: 8px; position: sticky; top: 52px; z-index: 15; padding: 10px 16px; background: rgba(11,11,15,0.94); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    .msearch { flex: 1; position: relative; }
+    .msearch svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--ink-faint); }
+    .msearch input { width: 100%; background: var(--bg-2); border: 1px solid var(--line-2); color: var(--ink); border-radius: 12px; padding: 10px 12px 10px 34px; font: inherit; font-size: 16px; outline: none; }
+    .msearch input:focus { border-color: var(--accent); }
+    .mbtn { display: inline-flex; align-items: center; gap: 6px; background: var(--ink); color: #000; border: 0; border-radius: 12px; padding: 0 14px; font: inherit; font-weight: 600; font-size: 14px; }
+    .mcount[hidden] { display: none; }
+    .mcount { background: var(--accent); color: #000; border-radius: 999px; min-width: 20px; height: 20px; display: inline-grid; place-items: center; font-size: 11.5px; padding: 0 6px; }
+
+    /* Filters become a bottom sheet */
+    .toolbar { position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 70; margin: 0; padding: 0; max-height: 86vh; overflow-y: auto; overscroll-behavior: contain;
+      background: #15151c; border: 0; border-top: 1px solid var(--line-2); border-radius: 22px 22px 0 0; transform: translateY(105%); transition: transform .28s cubic-bezier(.2,.8,.2,1); visibility: hidden; box-shadow: 0 -20px 60px rgba(0,0,0,0.6); }
+    .toolbar.open { transform: none; visibility: visible; }
+    .scrim { display: block; position: fixed; inset: 0; z-index: 65; background: rgba(0,0,0,0.55); }
+    .scrim[hidden] { display: none; }
+    .sheet-head { display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 2; background: #15151c; padding: 18px 16px 12px; border-bottom: 1px solid var(--line); }
+    .sheet-head b { font-size: 16px; }
+    .sheet-head .grab { position: absolute; top: 7px; left: 50%; width: 40px; height: 4px; margin-left: -20px; border-radius: 4px; background: var(--line-2); }
+    .sheet-foot { display: flex; gap: 10px; position: sticky; bottom: 0; z-index: 3; margin-top: 20px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: #15151c; border-top: 1px solid var(--line); }
+    .toolbar:not(.open) .sheet-foot { display: none; }
+    .sheet-foot .btn { justify-content: center; padding: 13px; font-size: 15px; border-radius: 14px; }
+    .sheet-foot .accent { flex: 1; }
+    .toolbar .wrap { padding-top: 12px; }
+    .toolbar .search { display: none; }
+    .tools { gap: 12px; }
+    .tools .seg { width: 100%; overflow-x: auto; scrollbar-width: none; }
+    .tools .seg button { flex: 1 0 auto; padding: 9px 12px; font-size: 13.5px; }
+    .view-seg .vt { display: inline; }
+    .tools .view-seg { display: grid; grid-template-columns: repeat(3, 1fr); border-radius: 16px; overflow: visible; }
+    .tools .view-seg button { justify-content: center; border-radius: 12px; }
+    .svc-chips > .chip:first-child { white-space: normal; text-align: left; }
+    #all { scroll-margin-top: 52px; }
+    #sort { width: 100%; padding-top: 11px; padding-bottom: 11px; font-size: 15px; }
+    .tools-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 10px; margin-top: 14px; }
+    .fld { display: flex; flex-direction: column; align-items: stretch; gap: 5px; }
+    .fld select { width: 100%; font-size: 14px; padding-top: 10px; padding-bottom: 10px; }
+    .svc-chips, .genre-chips, .chips { flex-wrap: wrap; overflow: visible; margin-top: 16px; }
+    .svc-chips > .chip:first-child, .genre-chips > .chip:first-child, .chips > .chip:first-child { flex-basis: 100%; font-weight: 600; color: var(--ink) !important; padding: 0; }
+    .chip { padding: 7px 12px; font-size: 13px; }
+
+    /* Results */
+    .result-line { font-size: 12.5px; margin: 14px 0 12px; }
+    .active-filters { flex-wrap: nowrap; overflow-x: auto; width: 100%; scrollbar-width: none; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
+    .cap .t { font-size: 13.5px; }
+    .cap .m { font-size: 11.5px; }
+    .badge { min-width: 30px; height: 30px; font-size: 13.5px; border-radius: 9px; top: 7px; left: 7px; }
+    .type-tag { top: 8px; right: 7px; font-size: 9.5px; }
+    .poster .on-mine { font-size: 9px; bottom: 7px; left: 7px; }
+    .hover { display: none; }
+    .card:hover .poster { transform: none; }
+    .group-head h3 { font-size: 24px; }
+    .group-head .gm { font-size: 12px; }
+    .group .strip { grid-auto-columns: 128px; }
+    .tier { grid-template-columns: 54px 1fr; }
+    .tier-label { font-size: 22px; }
+    .tier-label small { font-size: 9.5px; text-align: center; }
+    .tier-row { gap: 6px; padding: 8px; }
+    .mini { width: calc((100% - 18px) / 4); }
+    .spot { grid-template-columns: 104px 1fr; gap: 14px; padding: 14px; }
+    .spot h3 { font-size: 26px; }
+    .goals { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .goal { padding: 12px; }
+    .goal p { font-size: 13px; }
+    .upnext { grid-template-columns: 1fr; }
+    footer { margin-top: 40px; padding-bottom: 20px; }
+
+    /* App-style bottom tab bar */
+    .tabbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: rgba(14,14,19,0.94); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-top: 1px solid var(--line); }
+    .tabbar a { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 10.5px; font-weight: 600; color: var(--ink-faint); text-decoration: none; padding: 4px 0; }
+    .tabbar a svg { width: 22px; height: 22px; }
+    .tabbar a.on { color: var(--accent); }
+  }
+  body.sheet-open { overflow: hidden; }
 </style>
 </head>
 <body>
@@ -398,7 +510,13 @@
         <button class="btn accent" id="surprise" type="button">🎲 Surprise me</button>
       </div>
     </div>
-    <div class="toolbar">
+    <div class="mbar" id="mbar">
+      <label class="msearch"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="qm" type="search" placeholder="Search" aria-label="Search"></label>
+      <button class="mbtn" id="openSheet" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters<span class="mcount" id="mcount" hidden></span></button>
+    </div>
+    <div class="scrim" id="sheetScrim" hidden></div>
+    <div class="toolbar" id="sheet" role="dialog" aria-label="Filters and layout">
+      <div class="sheet-head"><span class="grab"></span><b>Filters &amp; layout</b><button class="btn" id="closeSheet" type="button">Done</button></div>
       <div class="wrap">
         <div class="tools">
           <label class="search">
@@ -440,38 +558,34 @@
           </div>
         </div>
         <div class="tools-row2">
-          <span class="lbl-sm">Released</span>
-          <select id="fDecade" aria-label="Release decade"><option value="">Any year</option></select>
-          <span class="lbl-sm" id="watchedLbl">Watched</span>
-          <select id="fWatched" aria-label="When I watched"><option value="">Any time</option></select>
-          <span class="lbl-sm">Length</span>
-          <select id="fLength" aria-label="Length">
+          <label class="fld"><span class="lbl-sm">Released</span><select id="fDecade" aria-label="Release decade"><option value="">Any year</option></select></label>
+          <label class="fld"><span class="lbl-sm" id="watchedLbl">Watched</span><select id="fWatched" aria-label="When I watched"><option value="">Any time</option></select></label>
+          <label class="fld"><span class="lbl-sm">Length</span><select id="fLength" aria-label="Length">
             <option value="">Any length</option>
             <option value="short">Under 90 min</option>
             <option value="mid">90 to 120 min</option>
             <option value="long">Over 2 hours</option>
             <option value="epic">Over 2.5 hours</option>
-          </select>
-          <span class="lbl-sm">IMDb</span>
-          <select id="fImdb" aria-label="IMDb score">
+          </select></label>
+          <label class="fld"><span class="lbl-sm">IMDb</span><select id="fImdb" aria-label="IMDb score">
             <option value="">Any score</option>
             <option value="8">8.0 and up</option>
             <option value="7">7.0 and up</option>
             <option value="6">6.0 and up</option>
             <option value="-6">Under 6.0</option>
-          </select>
-          <span class="lbl-sm" id="fTakeLbl">Me vs IMDb</span>
-          <select id="fTake" aria-label="Me versus IMDb">
+          </select></label>
+          <label class="fld"><span class="lbl-sm" id="fTakeLbl">Me vs IMDb</span><select id="fTake" aria-label="Me versus IMDb">
             <option value="">Any</option>
             <option value="above">I rated it higher</option>
             <option value="agree">We agree (within 0.5)</option>
             <option value="below">I rated it lower</option>
-          </select>
+          </select></label>
         </div>
         <div class="svc-chips" id="svcChips"></div>
         <div class="chips" id="ratingChips"></div>
         <div class="genre-chips" id="genreChips"></div>
       </div>
+      <div class="sheet-foot"><button class="btn" id="sheetReset" type="button">Clear all</button><button class="btn accent" id="sheetShow" type="button">Show titles</button></div>
     </div>
     <div class="wrap">
       <div id="spotlight" hidden></div>
@@ -496,6 +610,14 @@
     </div>
   </section>
 </main>
+
+<nav class="tabbar" aria-label="Sections">
+  <a href="#all" data-mode="watched" id="tabWatched"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>Watched</a>
+  <a href="#all" data-mode="want" id="tabWant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Want</a>
+  <a href="#all" id="tabSurprise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="15" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/></svg>Surprise</a>
+  <a href="#taste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Taste</a>
+  <a href="#next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Goals</a>
+</nav>
 
 <footer>
   <div class="wrap">
@@ -656,6 +778,7 @@
     $('bestStrip').innerHTML = best.map(cardHTML).join('');
   }
   function jumpToAll() { $('all').scrollIntoView({ behavior: 'smooth' }); }
+  function isPhone() { return window.matchMedia('(max-width: 760px)').matches; }
 
   function renderTaste() {
     var counts = {}, max = 0;
@@ -933,6 +1056,7 @@
     document.querySelectorAll('#modeSeg button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === state.mode); });
     $('sort').value = state.sort; $('fLength').value = state.len; $('fImdb').value = state.imdb; $('fTake').value = state.take;
     if ($('q').value.trim().toLowerCase() !== state.q) $('q').value = state.q;
+    if ($('qm').value.trim().toLowerCase() !== state.q) $('qm').value = state.q;
     $('allTitle').textContent = state.mode === 'want' ? 'Everything I want to watch' : 'Everything I\'ve rated';
     $('allDek').textContent = state.mode === 'want'
       ? 'My IMDb watchlist, minus what I\'ve already rated. The ~ score is a guess at what I\'d rate it, from how I rate similar genres and types versus IMDb.'
@@ -1053,6 +1177,11 @@
     $('activeFilters').innerHTML = labels.map(function (l) { return '<button class="af" data-k="' + esc(l[0]) + '">' + esc(l[1]) + '</button>'; }).join('');
     $('activeFilters').querySelectorAll('.af').forEach(function (b) { b.addEventListener('click', function () { clearOne(b.dataset.k); }); });
     $('reset').hidden = !labels.length;
+    var nf = labels.filter(function (l) { return l[0] !== 'q'; }).length;
+    $('mcount').hidden = !nf; $('mcount').textContent = nf;
+    $('sheetShow').textContent = 'Show ' + list.length.toLocaleString() + ' title' + (list.length === 1 ? '' : 's');
+    $('tabWatched').classList.toggle('on', state.mode === 'watched');
+    $('tabWant').classList.toggle('on', state.mode === 'want');
     renderView(list);
     if (state.mode === 'watched' || !state.w) renderActivityHighlight();
     writeURL();
@@ -1093,7 +1222,7 @@
 
   function setupControls() {
     var debounce;
-    $('q').addEventListener('input', function (e) { clearTimeout(debounce); var v = e.target.value.trim().toLowerCase(); debounce = setTimeout(function () { setState({ q: v }); }, 120); });
+    $('q').addEventListener('input', function (e) { $('qm').value = e.target.value; clearTimeout(debounce); var v = e.target.value.trim().toLowerCase(); debounce = setTimeout(function () { setState({ q: v }); }, 120); });
     $('sort').addEventListener('change', function (e) { setState({ sort: e.target.value }); });
     $('fDecade').addEventListener('change', function (e) { setState({ dec: e.target.value }); });
     $('fWatched').addEventListener('change', function (e) { setState({ w: e.target.value }); });
@@ -1125,9 +1254,21 @@
     $('reset').addEventListener('click', function () {
       var keep = { mode: state.mode, sort: state.sort, view: state.view };
       state = JSON.parse(JSON.stringify(DEFAULTS)); state.mode = keep.mode; state.sort = keep.sort; state.view = keep.view;
-      $('q').value = ''; limit = PAGE; render();
+      $('q').value = ''; $('qm').value = ''; limit = PAGE; render();
     });
     $('surprise').addEventListener('click', surprise);
+    var sheet = $('sheet'), scrim = $('sheetScrim');
+    function openSheet() { sheet.classList.add('open'); scrim.hidden = false; document.body.classList.add('sheet-open'); }
+    function closeSheet() { sheet.classList.remove('open'); scrim.hidden = true; document.body.classList.remove('sheet-open'); }
+    $('openSheet').addEventListener('click', openSheet);
+    $('closeSheet').addEventListener('click', closeSheet);
+    scrim.addEventListener('click', closeSheet);
+    $('sheetShow').addEventListener('click', function () { closeSheet(); $('mbar').scrollIntoView({ behavior: 'smooth' }); });
+    $('sheetReset').addEventListener('click', function () { $('reset').click(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sheet.classList.contains('open')) closeSheet(); });
+    var mdeb;
+    $('qm').addEventListener('input', function (e) { clearTimeout(mdeb); var v = e.target.value.trim().toLowerCase(); $('q').value = e.target.value; mdeb = setTimeout(function () { setState({ q: v }); }, 150); });
+    $('tabSurprise').addEventListener('click', function (e) { e.preventDefault(); surprise(); });
     document.querySelectorAll('a[data-mode]').forEach(function (a) {
       a.addEventListener('click', function (e) { e.preventDefault(); setState({ mode: a.dataset.mode }); jumpToAll(); });
     });

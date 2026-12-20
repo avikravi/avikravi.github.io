@@ -1000,6 +1000,13 @@ imdb/                   URL: /imdb. Added 2026-12-20. "Avi's Ratings": standalon
                          and keeps the last known posters/availability. If every JustWatch call fails it keeps the old
                          availability. imdb/goals.json is hand-kept (goals, services, the "Watch Goals 2027" Claude Doc
                          list); items matching a title in data.json use its live availability instead of the hand marks.
+                         PHONES (<=760px, 2026-12-20 per Avi "looks terrible on mobile"): posters come first. The toolbar
+                         becomes a slide-up bottom sheet (#sheet, "Filters & layout", sticky "Show N titles" footer),
+                         opened from a sticky compact bar (#mbar: search #qm synced with #q + "Filters" button with an
+                         active-filter count). App-style bottom tab bar (.tabbar: Watched, Want, Surprise, Taste, Goals).
+                         Stats scroll sideways, 2-column poster grid, no hover overlays. Test phones with Playwright
+                         at 390x844 (is_mobile) using the system Chrome, since plain headless screenshots can't open
+                         the sheet.
 hp-pmm-worksheet.html    Thin meta-refresh redirect stub → /hp (old pre-2026-08-22 URL, kept so
                          any existing links don't 404).
 zgx-nano-case-study.html Thin meta-refresh redirect stub → /hp/case-study (old pre-2026-08-22
