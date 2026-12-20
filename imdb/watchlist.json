@@ -1,0 +1,304 @@
+{
+ "services": [
+  "Netflix",
+  "Prime Video",
+  "Apple TV",
+  "YouTube Premium",
+  "Samsung TV Plus"
+ ],
+ "checked": "2026-12-20",
+ "goals": [
+  "Watch 75 titles in 2027 (about 6 a month)",
+  "Finish 6 full series from this list",
+  "Finish the Daniel Craig Bond run",
+  "Cap true-crime docs at 1 a month",
+  "Average 7.5+ for the year (2026 was 7.0)"
+ ],
+ "categories": [
+  {
+   "name": "Crime drama series",
+   "items": [
+    {
+     "title": "The Sopranos",
+     "kind": "Series",
+     "because": "Breaking Bad, Sons of Anarchy",
+     "on": [],
+     "elsewhere": "HBO Max"
+    },
+    {
+     "title": "Ozark",
+     "kind": "Series",
+     "because": "Better Call Saul",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "Narcos",
+     "kind": "Series",
+     "because": "Sacred Games, Griselda",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "Peaky Blinders",
+     "kind": "Series",
+     "because": "Sons of Anarchy",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "Fargo (season 1)",
+     "kind": "Series",
+     "because": "Better Call Saul",
+     "on": [],
+     "elsewhere": "Hulu"
+    },
+    {
+     "title": "The Wire",
+     "kind": "Series",
+     "because": "Delhi Crime",
+     "on": [],
+     "elsewhere": "HBO Max"
+    },
+    {
+     "title": "Mindhunter",
+     "kind": "Series",
+     "because": "Gone Girl",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    }
+   ]
+  },
+  {
+   "name": "Spy and mind-bending",
+   "items": [
+    {
+     "title": "The Americans",
+     "kind": "Series",
+     "because": "Homeland",
+     "on": [],
+     "elsewhere": "Hulu"
+    },
+    {
+     "title": "Andor",
+     "kind": "Series",
+     "because": "Slow Horses",
+     "on": [],
+     "elsewhere": "Disney+"
+    },
+    {
+     "title": "Dark",
+     "kind": "Series",
+     "because": "Lost, Severance",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "Sicario",
+     "kind": "Movie",
+     "because": "Bourne",
+     "on": [],
+     "elsewhere": null
+    },
+    {
+     "title": "Prisoners",
+     "kind": "Movie",
+     "because": "Gone Girl",
+     "on": [],
+     "elsewhere": null
+    },
+    {
+     "title": "Arrival",
+     "kind": "Movie",
+     "because": "Dune: Part Two, Ex Machina",
+     "on": [],
+     "elsewhere": null
+    },
+    {
+     "title": "Heat",
+     "kind": "Movie",
+     "because": "Ocean's Eleven, Den of Thieves",
+     "on": [],
+     "elsewhere": null
+    }
+   ]
+  },
+  {
+   "name": "Adult animation",
+   "items": [
+    {
+     "title": "Invincible",
+     "kind": "Series",
+     "because": "Rick and Morty",
+     "on": [
+      "Prime Video"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "Arcane",
+     "kind": "Series",
+     "because": "Castlevania",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "Blue Eye Samurai",
+     "kind": "Series",
+     "because": "Castlevania, Devil May Cry",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "Primal",
+     "kind": "Series",
+     "because": "Castlevania",
+     "on": [],
+     "elsewhere": "HBO Max"
+    }
+   ]
+  },
+  {
+   "name": "Comedy",
+   "items": [
+    {
+     "title": "Detroiters",
+     "kind": "Series",
+     "because": "I Think You Should Leave",
+     "on": [],
+     "elsewhere": null
+    },
+    {
+     "title": "The Chair Company",
+     "kind": "Series",
+     "because": "Friendship",
+     "on": [],
+     "elsewhere": "HBO Max"
+    },
+    {
+     "title": "Nathan For You",
+     "kind": "Series",
+     "because": "Tires",
+     "on": [],
+     "elsewhere": "Paramount+"
+    },
+    {
+     "title": "Step Brothers",
+     "kind": "Movie",
+     "because": "Superbad",
+     "on": [],
+     "elsewhere": null
+    },
+    {
+     "title": "Hot Fuzz",
+     "kind": "Movie",
+     "because": "21 Jump Street",
+     "on": [],
+     "elsewhere": null
+    }
+   ]
+  },
+  {
+   "name": "Indian and Korean",
+   "items": [
+    {
+     "title": "Paatal Lok",
+     "kind": "Series",
+     "because": "Delhi Crime",
+     "on": [
+      "Prime Video"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "Scam 1992",
+     "kind": "Series",
+     "because": "Sacred Games",
+     "on": [],
+     "elsewhere": "SonyLIV"
+    },
+    {
+     "title": "Gangs of Wasseypur",
+     "kind": "Movie",
+     "because": "Dhurandhar",
+     "on": [],
+     "elsewhere": null
+    },
+    {
+     "title": "Andhadhun",
+     "kind": "Movie",
+     "because": "12th Fail",
+     "on": [],
+     "elsewhere": null
+    },
+    {
+     "title": "Memories of Murder",
+     "kind": "Movie",
+     "because": "Parasite",
+     "on": [],
+     "elsewhere": null
+    },
+    {
+     "title": "The Handmaiden",
+     "kind": "Movie",
+     "because": "Oldboy",
+     "on": [],
+     "elsewhere": null
+    }
+   ]
+  },
+  {
+   "name": "Sports docs",
+   "items": [
+    {
+     "title": "Formula 1: Drive to Survive",
+     "kind": "Series",
+     "because": "F1: The Movie",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "The Last Dance",
+     "kind": "Series",
+     "because": "Giannis",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    },
+    {
+     "title": "Senna",
+     "kind": "Movie",
+     "because": "F1: The Movie",
+     "on": [],
+     "elsewhere": null
+    },
+    {
+     "title": "Quarterback",
+     "kind": "Series",
+     "because": "Untold",
+     "on": [
+      "Netflix"
+     ],
+     "elsewhere": null
+    }
+   ]
+  }
+ ]
+}

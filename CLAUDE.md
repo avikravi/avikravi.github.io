@@ -972,6 +972,22 @@ signspark/               URL: /signspark. Added 2026-10-18 (files supplied by Av
                          CC BY-NC 4.0, so this stays a non-commercial demo. Linked from the sidebar's Other Research
                          category, opening in a new tab ("for now", per Avi). To add clips: drop new viz_*.mp4 files in
                          and add their entries to manifest.json.
+imdb/                   URL: /imdb. Added 2026-12-20. "Avi's Ratings": standalone dark page (own tokens, Inter +
+                         Instrument Serif, no site sidebar, unlinked from nav like /kalshi) showing every title from Avi's
+                         IMDb ratings export as a poster card (his rating badge, type tag, hover = IMDb score/directors/
+                         genres, click = IMDb page). Sections: hero poster wall + stats, "best of the best" (9s and 10s),
+                         taste panels (rating spread bars that filter the grid, genre averages for 5+ titles, biggest gaps
+                         vs IMDb), the filterable grid (search, type, genre, sort, rating chips), and "Up next: 2027 goals".
+                         DATA: imdb/ratings.csv is IMDb's raw export (to update, replace it with a fresh export and push).
+                         scripts/imdb_build.py turns it into imdb/data.json and looks up posters via IMDb's public
+                         suggestion endpoint (v2.sg.media-imdb.com, no key), reusing posters already in data.json;
+                         --offline skips lookups (posters null -> gradient placeholder with the title). The Claude cloud
+                         sandbox can't reach that host, so .github/workflows/imdb.yml runs the build on push of the CSV or
+                         script (and on demand) and commits data.json. imdb/watchlist.json is hand-kept: goals, Avi's
+                         services (Netflix, Prime Video, Apple TV, YouTube Premium, Samsung TV Plus as of 2026-12-20) and
+                         the watch list from his "Watch Goals 2027" Claude Doc. Each item's "on" lists his services that
+                         include it (only originals/long-running licenses were marked); "elsewhere" names the service it
+                         lives on if not his; every item also links a live JustWatch search, since movies rotate.
 hp-pmm-worksheet.html    Thin meta-refresh redirect stub → /hp (old pre-2026-08-22 URL, kept so
                          any existing links don't 404).
 zgx-nano-case-study.html Thin meta-refresh redirect stub → /hp/case-study (old pre-2026-08-22
