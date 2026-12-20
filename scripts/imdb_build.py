@@ -22,6 +22,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -94,6 +95,16 @@ def clean_service(name):
     for suffix in (" Standard with Ads", " Basic with Ads", " with Ads", " Free"):
         if name.endswith(suffix) and not name.startswith("Pluto"):
             name = name[: -len(suffix)]
+    # Add-on channels sold through another store are the same service (Apple TV via Amazon is still Apple TV).
+    for suffix in (" Amazon Channel", " Apple TV Channel", " Apple TV channel", " Roku Premium Channel", " Roku Channel"):
+        if name.endswith(suffix) and name != "The Roku Channel":
+            name = name[: -len(suffix)]
+    for prefix, base in (("Paramount Plus", "Paramount+"), ("Paramount+", "Paramount+"), ("Peacock", "Peacock"),
+                         ("MGM Plus", "MGM+"), ("MGM+", "MGM+"), ("HBO Max", "HBO Max"), ("Starz", "Starz"),
+                         ("Plex", "Plex"), ("AMC+", "AMC+"), ("AMC Plus", "AMC+")):
+        if name.startswith(prefix):
+            name = base
+            break
     aliases = {
         "Amazon Prime Video": "Prime Video",
         "Apple TV Plus": "Apple TV",
@@ -119,8 +130,17 @@ def justwatch_lookup(tid, title, year):
     }).encode("utf-8")
     req = urllib.request.Request(JUSTWATCH_URL, data=body, headers={
         "Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        payload = json.loads(resp.read().decode("utf-8"))
+    payload = None
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as err:
+            if err.code != 429 or attempt == 5:
+                raise
+            wait = int(err.headers.get("Retry-After") or 0) or 15 * (attempt + 1)
+            time.sleep(min(wait, 120))
     edges = (((payload.get("data") or {}).get("popularTitles") or {}).get("edges")) or []
     nodes = [edge["node"] for edge in edges if edge.get("node")]
     match = None
@@ -150,7 +170,8 @@ def justwatch_lookup(tid, title, year):
         if not name or (name, kind) in seen:
             continue
         seen.add((name, kind))
-        where.append([name, kind, offer.get("standardWebURL") or ""])
+        # No deep links: they carry store catalog IDs, and the page links to JustWatch instead.
+        where.append([name, kind])
     where.sort(key=lambda item: (item[1] != "sub", item[0]))
     content = match.get("content") or {}
     poster = content.get("posterUrl")
@@ -230,7 +251,7 @@ def build(offline):
         try:
             found = justwatch_lookup(entry["id"], entry["title"], entry["year"])
             stats["streaming"] += 1
-            time.sleep(0.2)
+            time.sleep(1.0)  # JustWatch rate-limits at about 100 quick calls
         except Exception as err:
             stats["streaming_failed"] += 1
             detail = ""
