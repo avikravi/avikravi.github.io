@@ -14,6 +14,7 @@ on:
       - imdb/inbox/**
       - "!imdb/inbox/README.md"
       - scripts/imdb_build.py
+      - scripts/imdb_model.py
   schedule:
     - cron: "41 9 * * 1"   # Mondays: refresh streaming availability
   workflow_dispatch:
@@ -28,6 +29,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
+    timeout-minutes: 75  # a slow JustWatch day must not hold the queue for hours
     steps:
       - uses: actions/checkout@v7
 
