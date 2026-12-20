@@ -981,6 +981,10 @@ imdb/                   URL: /imdb. Added 2026-12-20. "Avi's Ratings": standalon
                          overall gap (k=3). Label it a guess, never a rating. Sections: hero poster wall + stats, 9s and
                          10s strip, taste panels (rating bars, genre averages, biggest gaps vs IMDb, per-month "When I
                          watched" bars; all click through to filters), the explorer, "Up next: 2027 goals".
+                         SERVICE BUTTONS (2026-12-20, Avi asked for clickable streaming buttons on Want to watch): #svcBar sits
+                         above the results on every screen size, both modes: Everything, My services, Netflix, Prime Video,
+                         Apple TV, YouTube (incl. Premium), Samsung TV Plus, Free with ads, brand-colored, with live counts,
+                         toggling state.svc (same as the chip row). #svcBarNote says when lookups are still pending.
                          EXPLORER: search, type (Movies/Series/Docs/Specials; group "Doc" = Documentary genre), 16 sorts,
                          released (decade/year), watched/added (year/month), length, IMDb score, me vs IMDb, where to
                          watch (On my services, Free, each service, rent/buy only, not streaming), rating chips, genre
