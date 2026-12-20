@@ -1,0 +1,46 @@
+name: Update IMDb ratings page
+
+# Rebuilds imdb/data.json (adds posters) whenever a new IMDb export is committed
+# as imdb/ratings.csv, or on demand. No secrets: posters come from IMDb's public
+# title-suggestion endpoint.
+on:
+  push:
+    branches: [main]
+    paths:
+      - imdb/ratings.csv
+      - scripts/imdb_build.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: imdb-page
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Build imdb/data.json
+        run: python scripts/imdb_build.py
+
+      - name: Commit data.json if it changed
+        run: |
+          if git diff --quiet -- imdb/data.json; then
+            echo "No changes to imdb/data.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imdb/data.json
+          git commit --quiet -m "Update IMDb page data (posters)"
+          git pull --quiet --rebase
+          git push --quiet
+          echo "Committed imdb/data.json."

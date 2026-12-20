@@ -1,0 +1,4583 @@
+{
+ "count": 225,
+ "updated": "2026-12-17",
+ "titles": [
+  {
+   "id": "tt0120484",
+   "title": "The Waterboy",
+   "rating": 6,
+   "date": "2026-12-17",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 195674,
+   "runtime": 90,
+   "year": 1998,
+   "genres": [
+    "Sport",
+    "Comedy"
+   ],
+   "directors": [
+    "Frank Coraci"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0055928",
+   "title": "Dr. No",
+   "rating": 6,
+   "date": "2026-12-17",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.2,
+   "votes": 201108,
+   "runtime": 110,
+   "year": 1962,
+   "genres": [
+    "Adventure",
+    "Thriller",
+    "Action"
+   ],
+   "directors": [
+    "Terence Young"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt6966692",
+   "title": "Green Book",
+   "rating": 8,
+   "date": "2026-12-11",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.2,
+   "votes": 715986,
+   "runtime": 130,
+   "year": 2018,
+   "genres": [
+    "Drama",
+    "Biography",
+    "Comedy",
+    "Music"
+   ],
+   "directors": [
+    "Peter Farrelly"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0126029",
+   "title": "Shrek",
+   "rating": 9,
+   "date": "2026-12-09",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.9,
+   "votes": 829122,
+   "runtime": 90,
+   "year": 2001,
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Comedy",
+    "Family",
+    "Adventure",
+    "Romance"
+   ],
+   "directors": [
+    "Andrew Adamson",
+    "Vicky Jenson"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt50969289",
+   "title": "Russell Brand: Open Secret",
+   "rating": 6,
+   "date": "2026-11-18",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 1913,
+   "runtime": 83,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Crime"
+   ],
+   "directors": [
+    "Olivia Isaacs"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0481499",
+   "title": "The Croods",
+   "rating": 7,
+   "date": "2026-11-07",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.1,
+   "votes": 257371,
+   "runtime": 98,
+   "year": 2013,
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "directors": [
+    "Kirk DeMicco",
+    "Chris Sanders"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0451079",
+   "title": "Horton Hears a Who!",
+   "rating": 6,
+   "date": "2026-11-07",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.8,
+   "votes": 161259,
+   "runtime": 86,
+   "year": 2008,
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Comedy",
+    "Fantasy",
+    "Drama",
+    "Music"
+   ],
+   "directors": [
+    "Jimmy Hayward",
+    "Steve Martino"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt33130902",
+   "title": "The Bad Guys: Haunted Heist",
+   "rating": 5,
+   "date": "2026-10-31",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 5.6,
+   "votes": 2367,
+   "runtime": 25,
+   "year": 2024,
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Crime",
+    "Family"
+   ],
+   "directors": [
+    "Kevin Peaty",
+    "Christo Stamboliev"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt10682266",
+   "title": "Hubie Halloween",
+   "rating": 5,
+   "date": "2026-10-31",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.3,
+   "votes": 71522,
+   "runtime": 103,
+   "year": 2020,
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Horror"
+   ],
+   "directors": [
+    "Steven Brill"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt4196776",
+   "title": "Jason Bourne",
+   "rating": 7,
+   "date": "2026-10-28",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 262618,
+   "runtime": 123,
+   "year": 2016,
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "directors": [
+    "Paul Greengrass"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1194173",
+   "title": "The Bourne Legacy",
+   "rating": 6,
+   "date": "2026-10-28",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 332259,
+   "runtime": 135,
+   "year": 2012,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "directors": [
+    "Tony Gilroy"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0440963",
+   "title": "The Bourne Ultimatum",
+   "rating": 8,
+   "date": "2026-10-28",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.0,
+   "votes": 692508,
+   "runtime": 115,
+   "year": 2007,
+   "genres": [
+    "Action",
+    "Thriller",
+    "Mystery"
+   ],
+   "directors": [
+    "Paul Greengrass"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0372183",
+   "title": "The Bourne Supremacy",
+   "rating": 8,
+   "date": "2026-10-28",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.7,
+   "votes": 522169,
+   "runtime": 108,
+   "year": 2004,
+   "genres": [
+    "Thriller",
+    "Action",
+    "Mystery"
+   ],
+   "directors": [
+    "Paul Greengrass"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0258463",
+   "title": "The Bourne Identity",
+   "rating": 8,
+   "date": "2026-10-21",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.8,
+   "votes": 626392,
+   "runtime": 119,
+   "year": 2002,
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Action"
+   ],
+   "directors": [
+    "Doug Liman"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt48437216",
+   "title": "Instadocs: AI Gone Wild",
+   "rating": 6,
+   "date": "2026-10-15",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 6.7,
+   "votes": 813,
+   "runtime": 27,
+   "year": 2026,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt44942157",
+   "title": "Instadocs: The Decoy Plane",
+   "rating": 4,
+   "date": "2026-10-15",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 5.7,
+   "votes": 650,
+   "runtime": 28,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "News"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt39847629",
+   "title": "Lorne",
+   "rating": 7,
+   "date": "2026-10-15",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.0,
+   "votes": 1859,
+   "runtime": 101,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "directors": [
+    "Morgan Neville"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt45584335",
+   "title": "Sam Morril: Incorrect",
+   "rating": 8,
+   "date": "2026-10-03",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 6.8,
+   "votes": 515,
+   "runtime": 47,
+   "year": 2026,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Sam Morril"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt44568097",
+   "title": "The Widower: 'Til Death Do Us Part",
+   "rating": 8,
+   "date": "2026-10-01",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 3506,
+   "runtime": 91,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Chris Smith"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt8272064",
+   "title": "Knock at the Cabin",
+   "rating": 6,
+   "date": "2026-09-30",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.1,
+   "votes": 145369,
+   "runtime": 100,
+   "year": 2023,
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Mystery"
+   ],
+   "directors": [
+    "M. Night Shyamalan"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt43619305",
+   "title": "A Toxic Love Story",
+   "rating": 6,
+   "date": "2026-09-27",
+   "type": "TV Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 8166,
+   "runtime": 90,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Alexandra Lacey"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt11561116",
+   "title": "The Whisper Man",
+   "rating": 6,
+   "date": "2026-09-27",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 76859,
+   "runtime": 111,
+   "year": 2026,
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ],
+   "directors": [
+    "James Ashcroft"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt10915286",
+   "title": "Tell Me Who I Am",
+   "rating": 8,
+   "date": "2026-09-27",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.6,
+   "votes": 21146,
+   "runtime": 86,
+   "year": 2019,
+   "genres": [
+    "Documentary",
+    "Drama",
+    "Mystery"
+   ],
+   "directors": [
+    "Ed Perkins"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt44113382",
+   "title": "Death of the Pastor's Wife",
+   "rating": 6,
+   "date": "2026-09-26",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 6.7,
+   "votes": 6988,
+   "runtime": 45,
+   "year": 2026,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt5875444",
+   "title": "Slow Horses",
+   "rating": 8,
+   "date": "2026-09-09",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.4,
+   "votes": 175645,
+   "runtime": 50,
+   "year": 2022,
+   "genres": [
+    "Thriller",
+    "Drama"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt0332452",
+   "title": "Troy",
+   "rating": 8,
+   "date": "2026-09-07",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.3,
+   "votes": 657676,
+   "runtime": 163,
+   "year": 2004,
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "directors": [
+    "Wolfgang Petersen"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2236054",
+   "title": "Mystery Road",
+   "rating": 6,
+   "date": "2026-08-15",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.7,
+   "votes": 9460,
+   "runtime": 121,
+   "year": 2013,
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "directors": [
+    "Ivan Sen"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0103767",
+   "title": "Baraka",
+   "rating": 6,
+   "date": "2026-08-15",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.5,
+   "votes": 43793,
+   "runtime": 96,
+   "year": 1992,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Ron Fricke"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt33499146",
+   "title": "The Dink",
+   "rating": 7,
+   "date": "2026-08-12",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.1,
+   "votes": 13018,
+   "runtime": 102,
+   "year": 2026,
+   "genres": [
+    "Comedy",
+    "Sport",
+    "Romance"
+   ],
+   "directors": [
+    "Josh Greenbaum"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15408560",
+   "title": "The Chair",
+   "rating": 6,
+   "date": "2026-08-01",
+   "type": "Short",
+   "group": "Movie",
+   "imdb": 6.8,
+   "votes": 4645,
+   "runtime": 24,
+   "year": 2023,
+   "genres": [
+    "Short",
+    "Horror"
+   ],
+   "directors": [
+    "Curry Barker"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt17658456",
+   "title": "Clean",
+   "rating": 6,
+   "date": "2026-07-30",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.4,
+   "votes": 352,
+   "runtime": 92,
+   "year": 2022,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Lachlan Mcleod"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt24169886",
+   "title": "The Instigators",
+   "rating": 6,
+   "date": "2026-07-29",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 46266,
+   "runtime": 101,
+   "year": 2024,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "Action",
+    "Comedy"
+   ],
+   "directors": [
+    "Doug Liman"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0427340",
+   "title": "Masters of the Universe",
+   "rating": 5,
+   "date": "2026-07-29",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.4,
+   "votes": 138768,
+   "runtime": 140,
+   "year": 2026,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "directors": [
+    "Travis Knight"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt13654226",
+   "title": "The Gorge",
+   "rating": 6,
+   "date": "2026-07-24",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.7,
+   "votes": 186334,
+   "runtime": 128,
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Romance",
+    "Sci-Fi",
+    "Adventure",
+    "Horror"
+   ],
+   "directors": [
+    "Scott Derrickson"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt27052633",
+   "title": "Echo Valley",
+   "rating": 8,
+   "date": "2026-07-23",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.3,
+   "votes": 26245,
+   "runtime": 104,
+   "year": 2025,
+   "genres": [
+    "Thriller",
+    "Drama"
+   ],
+   "directors": [
+    "Michael Pearce"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt12573454",
+   "title": "Sharper",
+   "rating": 7,
+   "date": "2026-07-23",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.7,
+   "votes": 40684,
+   "runtime": 116,
+   "year": 2023,
+   "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ],
+   "directors": [
+    "Benjamin Caron"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt28833276",
+   "title": "Hunting Housewives",
+   "rating": 3,
+   "date": "2026-07-09",
+   "type": "TV Movie",
+   "group": "Movie",
+   "imdb": 3.4,
+   "votes": 742,
+   "runtime": 85,
+   "year": 2024,
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "directors": [
+    "Marco Deufemia"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2267998",
+   "title": "Gone Girl",
+   "rating": 8,
+   "date": "2026-07-09",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.1,
+   "votes": 1199971,
+   "runtime": 149,
+   "year": 2014,
+   "genres": [
+    "Thriller",
+    "Drama",
+    "Mystery"
+   ],
+   "directors": [
+    "David Fincher"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt41376508",
+   "title": "Ridiculous",
+   "rating": 8,
+   "date": "2026-07-06",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 6.9,
+   "votes": 2836,
+   "runtime": 61,
+   "year": 2026,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Louis C.K."
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt42863533",
+   "title": "Maternal Instinct",
+   "rating": 8,
+   "date": "2026-06-15",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.2,
+   "votes": 13940,
+   "runtime": 94,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Jessica Dimmock"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt42873612",
+   "title": "Michael Jackson: The Verdict",
+   "rating": 5,
+   "date": "2026-06-09",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 5.0,
+   "votes": 8785,
+   "runtime": 60,
+   "year": 2026,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt21104890",
+   "title": "Gudetama: An Eggcellent Adventure",
+   "rating": 7,
+   "date": "2026-06-09",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.2,
+   "votes": 2076,
+   "runtime": 10,
+   "year": 2022,
+   "genres": [
+    "Animation",
+    "Short",
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt32093575",
+   "title": "Scary Movie",
+   "rating": 6,
+   "date": "2026-06-07",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 4.8,
+   "votes": 67761,
+   "runtime": 95,
+   "year": 2026,
+   "genres": [
+    "Horror",
+    "Comedy"
+   ],
+   "directors": [
+    "Michael Tiddes"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt22796892",
+   "title": "Aaron Chen: If Weren't Filmed, Nobody Would Believe",
+   "rating": 7,
+   "date": "2026-06-04",
+   "type": "Short",
+   "group": "Movie",
+   "imdb": 7.2,
+   "votes": 73,
+   "runtime": 40,
+   "year": 2022,
+   "genres": [
+    "Short",
+    "Comedy"
+   ],
+   "directors": [
+    "Henry Stone"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt28741830",
+   "title": "Shane Gillis: Beautiful Dogs",
+   "rating": 9,
+   "date": "2026-05-27",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 7.9,
+   "votes": 5859,
+   "runtime": 52,
+   "year": 2023,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "John McKeever"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15456166",
+   "title": "Shane Gillis: Live in Austin",
+   "rating": 9,
+   "date": "2026-05-27",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 8.3,
+   "votes": 2056,
+   "runtime": 48,
+   "year": 2021,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "John McKeever"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt34611082",
+   "title": "Ladies First",
+   "rating": 5,
+   "date": "2026-05-26",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.8,
+   "votes": 40547,
+   "runtime": 90,
+   "year": 2026,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Thea Sharrock"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt27613895",
+   "title": "GOAT",
+   "rating": 6,
+   "date": "2026-05-20",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 34337,
+   "runtime": 100,
+   "year": 2026,
+   "genres": [
+    "Animation",
+    "Sport",
+    "Action",
+    "Comedy",
+    "Family"
+   ],
+   "directors": [
+    "Tyree Dillihay",
+    "Adam Rosette"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt11280740",
+   "title": "Severance",
+   "rating": 8,
+   "date": "2026-05-19",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.6,
+   "votes": 419334,
+   "runtime": 50,
+   "year": 2022,
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt41082351",
+   "title": "Should I Marry a Murderer?",
+   "rating": 5,
+   "date": "2026-05-17",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 6.5,
+   "votes": 7117,
+   "runtime": 50,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt40792117",
+   "title": "The Crash",
+   "rating": 7,
+   "date": "2026-05-17",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.5,
+   "votes": 14879,
+   "runtime": 92,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Gareth Johnson"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1520211",
+   "title": "The Walking Dead",
+   "rating": 8,
+   "date": "2026-05-17",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.1,
+   "votes": 1225218,
+   "runtime": 45,
+   "year": 2010,
+   "genres": [
+    "Horror",
+    "Drama",
+    "Thriller"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt32244679",
+   "title": "The Roast of Tom Brady",
+   "rating": 8,
+   "date": "2026-05-16",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.2,
+   "votes": 6617,
+   "runtime": 179,
+   "year": 2024,
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "directors": [
+    "Beth McCarthy-Miller"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt3032476",
+   "title": "Better Call Saul",
+   "rating": 9,
+   "date": "2026-05-16",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 9.0,
+   "votes": 883412,
+   "runtime": 45,
+   "year": 2015,
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt1124373",
+   "title": "Sons of Anarchy",
+   "rating": 9,
+   "date": "2026-05-16",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.5,
+   "votes": 363541,
+   "runtime": 45,
+   "year": 2008,
+   "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt0108778",
+   "title": "Friends",
+   "rating": 8,
+   "date": "2026-05-16",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.8,
+   "votes": 1218219,
+   "runtime": 22,
+   "year": 1994,
+   "genres": [
+    "Romance",
+    "Comedy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt0087182",
+   "title": "Dune",
+   "rating": 8,
+   "date": "2026-04-24",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 195832,
+   "runtime": 137,
+   "year": 1984,
+   "genres": [
+    "Sci-Fi",
+    "Adventure",
+    "Action"
+   ],
+   "directors": [
+    "David Lynch"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt36933778",
+   "title": "Sheng Wang: Purple",
+   "rating": 8,
+   "date": "2026-04-16",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 7.2,
+   "votes": 515,
+   "runtime": 61,
+   "year": 2026,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Ali Wong"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt40826311",
+   "title": "Trust Me: The False Prophet",
+   "rating": 8,
+   "date": "2026-04-10",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.5,
+   "votes": 8070,
+   "runtime": 195,
+   "year": 2026,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt32572716",
+   "title": "The Truth and Tragedy of Moriah Wilson",
+   "rating": 6,
+   "date": "2026-04-08",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 5632,
+   "runtime": 95,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Marina Zenovich"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15940132",
+   "title": "War Machine",
+   "rating": 7,
+   "date": "2026-03-23",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.3,
+   "votes": 127679,
+   "runtime": 106,
+   "year": 2026,
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "directors": [
+    "Patrick Hughes"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt8115900",
+   "title": "The Bad Guys",
+   "rating": 7,
+   "date": "2026-03-22",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.9,
+   "votes": 84072,
+   "runtime": 100,
+   "year": 2022,
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Crime",
+    "Family"
+   ],
+   "directors": [
+    "Pierre Perifel"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt30017619",
+   "title": "The Bad Guys 2",
+   "rating": 8,
+   "date": "2026-03-22",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.0,
+   "votes": 32884,
+   "runtime": 104,
+   "year": 2025,
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Crime",
+    "Family",
+    "Mystery",
+    "Action"
+   ],
+   "directors": [
+    "Pierre Perifel",
+    "JP Sans"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt40233617",
+   "title": "Dynasty: The Murdochs",
+   "rating": 6,
+   "date": "2026-03-21",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 6.8,
+   "votes": 1696,
+   "runtime": 50,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt39792948",
+   "title": "Louis Theroux: Inside the Manosphere",
+   "rating": 8,
+   "date": "2026-03-21",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.9,
+   "votes": 18716,
+   "runtime": 91,
+   "year": 2026,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Adrian Choa"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt31491435",
+   "title": "Tires",
+   "rating": 9,
+   "date": "2026-03-18",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.7,
+   "votes": 28547,
+   "runtime": 20,
+   "year": 2024,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt29567915",
+   "title": "Nuremberg",
+   "rating": 7,
+   "date": "2026-03-16",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.3,
+   "votes": 128146,
+   "runtime": 148,
+   "year": 2025,
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller",
+    "Biography",
+    "War"
+   ],
+   "directors": [
+    "James Vanderbilt"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0470752",
+   "title": "Ex Machina",
+   "rating": 8,
+   "date": "2026-03-12",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.7,
+   "votes": 650518,
+   "runtime": 108,
+   "year": 2014,
+   "genres": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "directors": [
+    "Alex Garland"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt32493765",
+   "title": "The Dinosaurs",
+   "rating": 8,
+   "date": "2026-03-11",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.5,
+   "votes": 9636,
+   "runtime": 45,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt39509488",
+   "title": "The TikTok Killer",
+   "rating": 5,
+   "date": "2026-03-10",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 5.8,
+   "votes": 1464,
+   "runtime": 93,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt33014583",
+   "title": "Dhurandhar",
+   "rating": 8,
+   "date": "2026-03-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.2,
+   "votes": 155191,
+   "runtime": 214,
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "directors": [
+    "Aditya Dhar"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt8001106",
+   "title": "Giri/Haji",
+   "rating": 9,
+   "date": "2026-03-04",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.8,
+   "votes": 19896,
+   "runtime": 58,
+   "year": 2019,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt39398591",
+   "title": "Reality Check: Inside America's Next Top Model",
+   "rating": 6,
+   "date": "2026-03-04",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 6.5,
+   "votes": 4230,
+   "runtime": 165,
+   "year": 2026,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt4770018",
+   "title": "Love Island",
+   "rating": 8,
+   "date": "2026-02-23",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 5.3,
+   "votes": 5779,
+   "runtime": 60,
+   "year": 2015,
+   "genres": [
+    "Game-Show",
+    "Reality-TV",
+    "Romance"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt3398228",
+   "title": "BoJack Horseman",
+   "rating": 9,
+   "date": "2026-02-23",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.8,
+   "votes": 242674,
+   "runtime": 25,
+   "year": 2014,
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt1486217",
+   "title": "Archer",
+   "rating": 8,
+   "date": "2026-02-23",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.6,
+   "votes": 177811,
+   "runtime": 22,
+   "year": 2009,
+   "genres": [
+    "Animation",
+    "Action",
+    "Comedy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt39389929",
+   "title": "The Investigation of Lucy Letby",
+   "rating": 6,
+   "date": "2026-02-12",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.5,
+   "votes": 4662,
+   "runtime": 92,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Dominic Sivyer"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt32150119",
+   "title": "The Thinking Game",
+   "rating": 8,
+   "date": "2026-01-27",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.6,
+   "votes": 2049,
+   "runtime": 84,
+   "year": 2024,
+   "genres": [
+    "Animation",
+    "Documentary",
+    "Sci-Fi"
+   ],
+   "directors": [
+    "Greg Kohs"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt39140662",
+   "title": "Kidnapped: Elizabeth Smart",
+   "rating": 7,
+   "date": "2026-01-25",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.7,
+   "votes": 6983,
+   "runtime": 91,
+   "year": 2026,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Benedict Sanderson"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt39307372",
+   "title": "Kill Tony: Once Upon a Time in Texas",
+   "rating": 4,
+   "date": "2026-01-23",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 4.1,
+   "votes": 481,
+   "runtime": null,
+   "year": 2026,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Anthony Giordano"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1796960",
+   "title": "Homeland",
+   "rating": 9,
+   "date": "2026-01-23",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.3,
+   "votes": 391302,
+   "runtime": 60,
+   "year": 2011,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt39049795",
+   "title": "Evil Influencer: The Jodi Hildebrandt Story",
+   "rating": 6,
+   "date": "2026-01-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 5239,
+   "runtime": 100,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Skye Borgman"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt35882698",
+   "title": "The Twister: Caught in the Storm",
+   "rating": 8,
+   "date": "2026-01-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.8,
+   "votes": 5247,
+   "runtime": 89,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Alexandra Lacey"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt35627915",
+   "title": "Being Eddie",
+   "rating": 7,
+   "date": "2026-01-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.8,
+   "votes": 5026,
+   "runtime": 103,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "directors": [
+    "Angus Wall"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt32445572",
+   "title": "Sean Combs: The Reckoning",
+   "rating": 7,
+   "date": "2026-01-06",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.4,
+   "votes": 13986,
+   "runtime": 242,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime",
+    "Biography",
+    "Music"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt32063098",
+   "title": "Ballad of a Small Player",
+   "rating": 6,
+   "date": "2026-01-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.9,
+   "votes": 27573,
+   "runtime": 101,
+   "year": 2025,
+   "genres": [
+    "Thriller",
+    "Drama",
+    "Mystery",
+    "Crime"
+   ],
+   "directors": [
+    "Edward Berger"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt39227597",
+   "title": "Dave Chappelle: The Unstoppable",
+   "rating": 6,
+   "date": "2025-12-26",
+   "type": "TV Special",
+   "group": "Special",
+   "imdb": 6.3,
+   "votes": 5755,
+   "runtime": 75,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "directors": [
+    "Rikki Hughes"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt5639354",
+   "title": "A Fantastic Woman",
+   "rating": 8,
+   "date": "2025-12-05",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.1,
+   "votes": 28818,
+   "runtime": 104,
+   "year": 2017,
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Sebastián Lelio"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0095675",
+   "title": "Women on the Verge of a Nervous Breakdown",
+   "rating": 8,
+   "date": "2025-12-05",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.5,
+   "votes": 51769,
+   "runtime": 88,
+   "year": 1988,
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "directors": [
+    "Pedro Almodóvar"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt31137117",
+   "title": "The Carman Family Deaths",
+   "rating": 6,
+   "date": "2025-11-22",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 4076,
+   "runtime": 90,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime",
+    "Thriller"
+   ],
+   "directors": [
+    "Yon Motskin"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0103488",
+   "title": "Martin",
+   "rating": 8,
+   "date": "2025-11-19",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.5,
+   "votes": 12342,
+   "runtime": 30,
+   "year": 1992,
+   "genres": [
+    "Romance",
+    "Drama",
+    "Comedy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt1312221",
+   "title": "Frankenstein",
+   "rating": 7,
+   "date": "2025-11-10",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.4,
+   "votes": 352268,
+   "runtime": 149,
+   "year": 2025,
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Drama",
+    "Fantasy"
+   ],
+   "directors": [
+    "Guillermo del Toro"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0910936",
+   "title": "Pineapple Express",
+   "rating": 8,
+   "date": "2025-11-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.9,
+   "votes": 377157,
+   "runtime": 112,
+   "year": 2008,
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Action"
+   ],
+   "directors": [
+    "David Gordon Green"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt6524350",
+   "title": "Big Mouth",
+   "rating": 8,
+   "date": "2025-10-31",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.7,
+   "votes": 100480,
+   "runtime": 30,
+   "year": 2017,
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt38457052",
+   "title": "Aileen: Queen of the Serial Killers",
+   "rating": 6,
+   "date": "2025-10-31",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.1,
+   "votes": 5333,
+   "runtime": 104,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Emily Turner"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2401814",
+   "title": "The Loneliest Whale: The Search for 52",
+   "rating": 6,
+   "date": "2025-10-23",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.5,
+   "votes": 716,
+   "runtime": 96,
+   "year": 2021,
+   "genres": [
+    "Documentary",
+    "Adventure"
+   ],
+   "directors": [
+    "Joshua Zeman"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt34962891",
+   "title": "The Perfect Neighbor",
+   "rating": 7,
+   "date": "2025-10-19",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.1,
+   "votes": 34957,
+   "runtime": 96,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "directors": [
+    "Geeta Gandbhir"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt7130300",
+   "title": "The Woman in Cabin 10",
+   "rating": 5,
+   "date": "2025-10-15",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.8,
+   "votes": 78358,
+   "runtime": 92,
+   "year": 2025,
+   "genres": [
+    "Thriller",
+    "Drama",
+    "Mystery"
+   ],
+   "directors": [
+    "Simon Stone"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt14168118",
+   "title": "7 Prisoners",
+   "rating": 7,
+   "date": "2025-09-22",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.1,
+   "votes": 10701,
+   "runtime": 93,
+   "year": 2021,
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "directors": [
+    "Alexandre Moratto"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0272152",
+   "title": "K-PAX",
+   "rating": 9,
+   "date": "2025-09-18",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.4,
+   "votes": 205238,
+   "runtime": 120,
+   "year": 2001,
+   "genres": [
+    "Mystery",
+    "Sci-Fi",
+    "Drama"
+   ],
+   "directors": [
+    "Iain Softley"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt37898320",
+   "title": "aka Charlie Sheen",
+   "rating": 7,
+   "date": "2025-09-14",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.5,
+   "votes": 13150,
+   "runtime": 90,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt7786486",
+   "title": "Superwog",
+   "rating": 8,
+   "date": "2025-09-02",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.7,
+   "votes": 2330,
+   "runtime": 30,
+   "year": 2017,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt37670615",
+   "title": "The Truth About Jussie Smollett?",
+   "rating": 4,
+   "date": "2025-09-02",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 4.9,
+   "votes": 2298,
+   "runtime": 90,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Gagan Rehill"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt35629490",
+   "title": "Katrina: Come Hell and High Water",
+   "rating": 8,
+   "date": "2025-09-02",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.0,
+   "votes": 3000,
+   "runtime": 60,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt32376299",
+   "title": "America's Team: The Gambler and His Cowboys",
+   "rating": 7,
+   "date": "2025-09-02",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.2,
+   "votes": 2269,
+   "runtime": 45,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Sport"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt31868189",
+   "title": "Happy Gilmore 2",
+   "rating": 7,
+   "date": "2025-09-02",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.1,
+   "votes": 125254,
+   "runtime": 114,
+   "year": 2025,
+   "genres": [
+    "Comedy",
+    "Sport"
+   ],
+   "directors": [
+    "Kyle Newacheck"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt27489557",
+   "title": "Abigail",
+   "rating": 5,
+   "date": "2025-09-02",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.5,
+   "votes": 126446,
+   "runtime": 109,
+   "year": 2024,
+   "genres": [
+    "Thriller",
+    "Horror",
+    "Action",
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "directors": [
+    "Matt Bettinelli-Olpin",
+    "Tyler Gillett"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1001526",
+   "title": "Megamind",
+   "rating": 7,
+   "date": "2025-09-02",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.3,
+   "votes": 333731,
+   "runtime": 95,
+   "year": 2010,
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi",
+    "Action",
+    "Crime",
+    "Fantasy",
+    "Adventure"
+   ],
+   "directors": [
+    "Tom McGrath"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt37649515",
+   "title": "Jim Jefferies: Two Limb Policy",
+   "rating": 7,
+   "date": "2025-08-15",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.8,
+   "votes": 1964,
+   "runtime": 63,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Talk-Show",
+    "Comedy"
+   ],
+   "directors": [
+    "Scott Zabielski"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt9398466",
+   "title": "Delhi Crime",
+   "rating": 8,
+   "date": "2025-08-14",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.4,
+   "votes": 31597,
+   "runtime": 50,
+   "year": 2019,
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt36856570",
+   "title": "Trainwreck: Storm Area 51",
+   "rating": 5,
+   "date": "2025-08-05",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 5.6,
+   "votes": 2504,
+   "runtime": 97,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt36856538",
+   "title": "Trainwreck: P.I. Moms",
+   "rating": 4,
+   "date": "2025-08-05",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 4.7,
+   "votes": 1800,
+   "runtime": 45,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Phil Bowman"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt36856496",
+   "title": "Trainwreck: The Real Project X",
+   "rating": 5,
+   "date": "2025-08-05",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.8,
+   "votes": 3728,
+   "runtime": 48,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Alex Wood"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2869728",
+   "title": "Ride Along 2",
+   "rating": 5,
+   "date": "2025-07-27",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.9,
+   "votes": 68525,
+   "runtime": 102,
+   "year": 2016,
+   "genres": [
+    "Comedy",
+    "Action",
+    "Crime"
+   ],
+   "directors": [
+    "Tim Story"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1408253",
+   "title": "Ride Along",
+   "rating": 6,
+   "date": "2025-07-27",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 131213,
+   "runtime": 99,
+   "year": 2014,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "directors": [
+    "Tim Story"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0493464",
+   "title": "Wanted",
+   "rating": 7,
+   "date": "2025-07-26",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.7,
+   "votes": 433236,
+   "runtime": 110,
+   "year": 2008,
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ],
+   "directors": [
+    "Timur Bekmambetov"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt4158110",
+   "title": "Mr. Robot",
+   "rating": 10,
+   "date": "2025-07-24",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.5,
+   "votes": 479344,
+   "runtime": 45,
+   "year": 2015,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt36856514",
+   "title": "Trainwreck: Balloon Boy",
+   "rating": 6,
+   "date": "2025-07-24",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.6,
+   "votes": 3338,
+   "runtime": 52,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Gillian Pachter"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt36856455",
+   "title": "Trainwreck: Poop Cruise",
+   "rating": 7,
+   "date": "2025-07-24",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.0,
+   "votes": 10365,
+   "runtime": 55,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "James Ross"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt30505698",
+   "title": "Friendship",
+   "rating": 9,
+   "date": "2025-07-24",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 43372,
+   "runtime": 100,
+   "year": 2024,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Andrew DeYoung"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt16311594",
+   "title": "F1: The Movie",
+   "rating": 9,
+   "date": "2025-07-24",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.6,
+   "votes": 407321,
+   "runtime": 155,
+   "year": 2025,
+   "genres": [
+    "Sport",
+    "Drama"
+   ],
+   "directors": [
+    "Joseph Kosinski"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt33301469",
+   "title": "Mr. McMahon",
+   "rating": 8,
+   "date": "2025-07-04",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.7,
+   "votes": 12082,
+   "runtime": 60,
+   "year": 2024,
+   "genres": [
+    "Documentary",
+    "Sport",
+    "Biography",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt10919420",
+   "title": "Squid Game",
+   "rating": 9,
+   "date": "2025-07-04",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.9,
+   "votes": 786477,
+   "runtime": 60,
+   "year": 2021,
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Drama",
+    "Action",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt30253036",
+   "title": "Kinda Pregnant",
+   "rating": 4,
+   "date": "2025-06-30",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 4.9,
+   "votes": 19018,
+   "runtime": 97,
+   "year": 2025,
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "directors": [
+    "Tyler Spindel"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15789898",
+   "title": "Gold & Greed: The Hunt for Fenn's Treasure",
+   "rating": 7,
+   "date": "2025-06-30",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.1,
+   "votes": 1449,
+   "runtime": 60,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt4428398",
+   "title": "Paws of Fury: The Legend of Hank",
+   "rating": 4,
+   "date": "2025-06-29",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.8,
+   "votes": 7779,
+   "runtime": 98,
+   "year": 2022,
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Action",
+    "Family",
+    "Adventure",
+    "Fantasy"
+   ],
+   "directors": [
+    "Chris Bailey",
+    "Mark Koetsier",
+    "Rob Minkoff"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt6517102",
+   "title": "Castlevania",
+   "rating": 8,
+   "date": "2025-06-26",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.3,
+   "votes": 97845,
+   "runtime": 23,
+   "year": 2017,
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Horror",
+    "Drama"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt2361509",
+   "title": "The Intern",
+   "rating": 7,
+   "date": "2025-06-25",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.1,
+   "votes": 318390,
+   "runtime": 121,
+   "year": 2015,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "directors": [
+    "Nancy Meyers"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt14205554",
+   "title": "KPop Demon Hunters",
+   "rating": 6,
+   "date": "2025-06-25",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.4,
+   "votes": 147666,
+   "runtime": 95,
+   "year": 2025,
+   "genres": [
+    "Animation",
+    "Musical",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Music",
+    "Comedy",
+    "Family"
+   ],
+   "directors": [
+    "Chris Appelhans",
+    "Maggie Kang"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt35628853",
+   "title": "Titan: The OceanGate Disaster",
+   "rating": 8,
+   "date": "2025-06-20",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.7,
+   "votes": 11242,
+   "runtime": 111,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Mark Monroe"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0112722",
+   "title": "Copycat",
+   "rating": 4,
+   "date": "2025-06-20",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 88608,
+   "runtime": 123,
+   "year": 1995,
+   "genres": [
+    "Mystery",
+    "Drama",
+    "Thriller"
+   ],
+   "directors": [
+    "Jon Amiel"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt36856306",
+   "title": "Trainwreck: Mayor of Mayhem",
+   "rating": 6,
+   "date": "2025-06-19",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 3730,
+   "runtime": 49,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Drama"
+   ],
+   "directors": [
+    "Shianne Brown"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15716776",
+   "title": "Devil May Cry",
+   "rating": 8,
+   "date": "2025-06-18",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.5,
+   "votes": 35205,
+   "runtime": 30,
+   "year": 2025,
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Mystery"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt26047818",
+   "title": "Anyone But You",
+   "rating": 5,
+   "date": "2025-06-13",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.1,
+   "votes": 184020,
+   "runtime": 103,
+   "year": 2023,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Will Gluck"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2788710",
+   "title": "The Interview",
+   "rating": 8,
+   "date": "2025-06-10",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.5,
+   "votes": 381910,
+   "runtime": 112,
+   "year": 2014,
+   "genres": [
+    "Comedy",
+    "Action",
+    "Adventure"
+   ],
+   "directors": [
+    "Evan Goldberg",
+    "Seth Rogen"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2557490",
+   "title": "A Million Ways to Die in the West",
+   "rating": 5,
+   "date": "2025-06-10",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.1,
+   "votes": 213510,
+   "runtime": 116,
+   "year": 2014,
+   "genres": [
+    "Comedy",
+    "Western"
+   ],
+   "directors": [
+    "Seth MacFarlane"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2294449",
+   "title": "22 Jump Street",
+   "rating": 7,
+   "date": "2025-06-10",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.0,
+   "votes": 450021,
+   "runtime": 112,
+   "year": 2014,
+   "genres": [
+    "Comedy",
+    "Action",
+    "Crime",
+    "Mystery"
+   ],
+   "directors": [
+    "Phil Lord",
+    "Christopher Miller"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1232829",
+   "title": "21 Jump Street",
+   "rating": 8,
+   "date": "2025-06-10",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.2,
+   "votes": 660912,
+   "runtime": 109,
+   "year": 2012,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "directors": [
+    "Phil Lord",
+    "Christopher Miller"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0829482",
+   "title": "Superbad",
+   "rating": 8,
+   "date": "2025-06-10",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.6,
+   "votes": 710057,
+   "runtime": 113,
+   "year": 2007,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Greg Mottola"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2561572",
+   "title": "Get Hard",
+   "rating": 8,
+   "date": "2025-06-09",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.0,
+   "votes": 158169,
+   "runtime": 100,
+   "year": 2015,
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "directors": [
+    "Etan Cohen"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15435876",
+   "title": "The Penguin",
+   "rating": 9,
+   "date": "2025-06-09",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 8.5,
+   "votes": 256882,
+   "runtime": 60,
+   "year": 2024,
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt36852036",
+   "title": "Power Moves with Shaquille O'Neal",
+   "rating": 7,
+   "date": "2025-06-08",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 6.7,
+   "votes": 474,
+   "runtime": 30,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Sport"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt36414438",
+   "title": "Race for the Crown",
+   "rating": 6,
+   "date": "2025-06-08",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 6.8,
+   "votes": 353,
+   "runtime": 45,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Sport"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt1670345",
+   "title": "Now You See Me",
+   "rating": 7,
+   "date": "2025-06-05",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.2,
+   "votes": 783634,
+   "runtime": 115,
+   "year": 2013,
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ],
+   "directors": [
+    "Louis Leterrier"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1365050",
+   "title": "Beasts of No Nation",
+   "rating": 7,
+   "date": "2025-06-04",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.7,
+   "votes": 92911,
+   "runtime": 137,
+   "year": 2015,
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "directors": [
+    "Cary Joji Fukunaga"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1198138",
+   "title": "Obsessed",
+   "rating": 4,
+   "date": "2025-06-04",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.1,
+   "votes": 36663,
+   "runtime": 108,
+   "year": 2009,
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Romance"
+   ],
+   "directors": [
+    "Steve Shill"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt11003218",
+   "title": "Pig",
+   "rating": 7,
+   "date": "2025-05-26",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.9,
+   "votes": 107730,
+   "runtime": 92,
+   "year": 2021,
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "directors": [
+    "Michael Sarnoski"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt10050772",
+   "title": "I Think You Should Leave with Tim Robinson",
+   "rating": 9,
+   "date": "2025-05-26",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.1,
+   "votes": 27875,
+   "runtime": 16,
+   "year": 2019,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt6077448",
+   "title": "Sacred Games",
+   "rating": 9,
+   "date": "2025-05-18",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.4,
+   "votes": 99718,
+   "runtime": null,
+   "year": 2018,
+   "genres": [
+    "Drama",
+    "Crime",
+    "Action",
+    "Thriller",
+    "Mystery"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt36242714",
+   "title": "Turning Point: The Vietnam War",
+   "rating": 7,
+   "date": "2025-05-18",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.9,
+   "votes": 3420,
+   "runtime": 75,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt2085059",
+   "title": "Black Mirror",
+   "rating": 8,
+   "date": "2025-05-18",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.7,
+   "votes": 757006,
+   "runtime": 60,
+   "year": 2011,
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Sci-Fi",
+    "Mystery",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt10682000",
+   "title": "Sound & Fury",
+   "rating": 6,
+   "date": "2025-05-18",
+   "type": "Short",
+   "group": "Movie",
+   "imdb": 6.5,
+   "votes": 2226,
+   "runtime": 41,
+   "year": 2019,
+   "genres": [
+    "Animation",
+    "Short",
+    "Music",
+    "Sci-Fi"
+   ],
+   "directors": [
+    "Michael Arias",
+    "Masaru Matsumoto",
+    "Junpei Mizusaki",
+    "Kōji Morimoto",
+    "Elsa Nakamichi",
+    "Henry Thurlow"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt10638522",
+   "title": "Talk to Me",
+   "rating": 7,
+   "date": "2025-05-18",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.0,
+   "votes": 232228,
+   "runtime": 95,
+   "year": 2022,
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "directors": [
+    "Danny Philippou",
+    "Michael Philippou"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt36590949",
+   "title": "Fred & Rose West: A British Horror Story",
+   "rating": 5,
+   "date": "2025-05-16",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 6.6,
+   "votes": 6607,
+   "runtime": 60,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt32165461",
+   "title": "The Quilters",
+   "rating": 8,
+   "date": "2025-05-16",
+   "type": "Short",
+   "group": "Movie",
+   "imdb": 7.9,
+   "votes": 1503,
+   "runtime": 33,
+   "year": 2024,
+   "genres": [
+    "Documentary",
+    "Short"
+   ],
+   "directors": [
+    "Jenifer McShane"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15402976",
+   "title": "Untold",
+   "rating": 8,
+   "date": "2025-05-16",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.2,
+   "votes": 10443,
+   "runtime": null,
+   "year": 2021,
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Sport",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt35630036",
+   "title": "American Manhunt: Osama Bin Laden",
+   "rating": 8,
+   "date": "2025-05-15",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.7,
+   "votes": 12320,
+   "runtime": 60,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime",
+    "History"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt5715874",
+   "title": "The Killing of a Sacred Deer",
+   "rating": 8,
+   "date": "2025-05-12",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.0,
+   "votes": 221329,
+   "runtime": 121,
+   "year": 2017,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "Horror"
+   ],
+   "directors": [
+    "Yorgos Lanthimos"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt36592065",
+   "title": "A Deadly American Marriage",
+   "rating": 6,
+   "date": "2025-05-12",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 8506,
+   "runtime": 102,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Jessica Burgess",
+    "Jenny Popplewell"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0944947",
+   "title": "Game of Thrones",
+   "rating": 10,
+   "date": "2025-05-12",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 9.2,
+   "votes": 2693701,
+   "runtime": 60,
+   "year": 2011,
+   "genres": [
+    "Fantasy",
+    "Drama"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt1305806",
+   "title": "The Secret in Their Eyes",
+   "rating": 7,
+   "date": "2025-05-11",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.2,
+   "votes": 247843,
+   "runtime": 129,
+   "year": 2009,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "Romance"
+   ],
+   "directors": [
+    "Juan José Campanella"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0256009",
+   "title": "The Devil's Backbone",
+   "rating": 6,
+   "date": "2025-05-10",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.3,
+   "votes": 76890,
+   "runtime": 106,
+   "year": 2001,
+   "genres": [
+    "Horror",
+    "Drama",
+    "Thriller"
+   ],
+   "directors": [
+    "Guillermo del Toro"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0057643",
+   "title": "The Executioner",
+   "rating": 4,
+   "date": "2025-05-08",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.9,
+   "votes": 8403,
+   "runtime": 90,
+   "year": 1963,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "directors": [
+    "Luis García Berlanga"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0240772",
+   "title": "Ocean's Eleven",
+   "rating": 8,
+   "date": "2025-05-07",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.7,
+   "votes": 690813,
+   "runtime": 116,
+   "year": 2001,
+   "genres": [
+    "Thriller",
+    "Crime"
+   ],
+   "directors": [
+    "Steven Soderbergh"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0494652",
+   "title": "Welcome Home, Roscoe Jenkins",
+   "rating": 4,
+   "date": "2025-05-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.6,
+   "votes": 17125,
+   "runtime": 114,
+   "year": 2008,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Malcolm D. Lee"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0408839",
+   "title": "The Heartbreak Kid",
+   "rating": 5,
+   "date": "2025-05-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.9,
+   "votes": 103318,
+   "runtime": 116,
+   "year": 2007,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Bobby Farrelly",
+    "Peter Farrelly"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt19037550",
+   "title": "Love on the Spectrum U.S.",
+   "rating": 8,
+   "date": "2025-04-27",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.5,
+   "votes": 7659,
+   "runtime": 40,
+   "year": 2022,
+   "genres": [
+    "Documentary",
+    "Reality-TV",
+    "Romance",
+    "Comedy",
+    "Drama"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt21746178",
+   "title": "The Anthrax Attacks",
+   "rating": 6,
+   "date": "2025-04-24",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.3,
+   "votes": 2555,
+   "runtime": 94,
+   "year": 2022,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Dan Krauss"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt31806040",
+   "title": "The Diamond Heist",
+   "rating": 7,
+   "date": "2025-04-23",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.0,
+   "votes": 2332,
+   "runtime": 45,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime",
+    "History",
+    "Mystery"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt15260794",
+   "title": "Turning Point: 9/11 and the War on Terror",
+   "rating": 8,
+   "date": "2025-04-22",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.9,
+   "votes": 13676,
+   "runtime": 60,
+   "year": 2021,
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt36351149",
+   "title": "Oklahoma City Bombing: American Terror",
+   "rating": 6,
+   "date": "2025-04-21",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.8,
+   "votes": 4030,
+   "runtime": 83,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Greg Tillman"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt30750108",
+   "title": "The Glass Dome",
+   "rating": 7,
+   "date": "2025-04-19",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 6.7,
+   "votes": 12661,
+   "runtime": 45,
+   "year": 2025,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt36151929",
+   "title": "Bad Influence: The Dark Side of Kidfluencing",
+   "rating": 6,
+   "date": "2025-04-16",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 6.4,
+   "votes": 3653,
+   "runtime": 50,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt27218960",
+   "title": "Y2K",
+   "rating": 5,
+   "date": "2025-04-16",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 4.7,
+   "votes": 21919,
+   "runtime": 91,
+   "year": 2024,
+   "genres": [
+    "Comedy",
+    "Sci-Fi",
+    "Horror"
+   ],
+   "directors": [
+    "Kyle Mooney"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt27370649",
+   "title": "North of North",
+   "rating": 8,
+   "date": "2025-04-15",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.5,
+   "votes": 9428,
+   "runtime": 25,
+   "year": 2025,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt0839980",
+   "title": "Semi-Pro",
+   "rating": 6,
+   "date": "2025-04-15",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.8,
+   "votes": 90418,
+   "runtime": 91,
+   "year": 2008,
+   "genres": [
+    "Comedy",
+    "Sport"
+   ],
+   "directors": [
+    "Kent Alterman"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt12584954",
+   "title": "Twisters",
+   "rating": 7,
+   "date": "2025-04-07",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.5,
+   "votes": 203172,
+   "runtime": 122,
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "directors": [
+    "Lee Isaac Chung"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt8008948",
+   "title": "Den of Thieves: Pantera",
+   "rating": 7,
+   "date": "2025-04-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.3,
+   "votes": 47011,
+   "runtime": 144,
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "directors": [
+    "Christian Gudegast"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt35672900",
+   "title": "Coulda Been Love",
+   "rating": 8,
+   "date": "2025-04-05",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.0,
+   "votes": 212,
+   "runtime": null,
+   "year": 2025,
+   "genres": [
+    "Reality-TV",
+    "Comedy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt34269065",
+   "title": "Jerry Springer: Fights, Camera, Action",
+   "rating": 7,
+   "date": "2025-04-05",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 6.4,
+   "votes": 5066,
+   "runtime": 50,
+   "year": 2025,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt32307218",
+   "title": "Dancing for the Devil: The 7M TikTok Cult",
+   "rating": 6,
+   "date": "2025-04-05",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 6.1,
+   "votes": 5809,
+   "runtime": 60,
+   "year": 2024,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt32138523",
+   "title": "Avicii - I'm Tim",
+   "rating": 7,
+   "date": "2025-04-05",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.7,
+   "votes": 8786,
+   "runtime": 95,
+   "year": 2024,
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Music"
+   ],
+   "directors": [
+    "Henrik Burman"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt21439528",
+   "title": "The Volcano: Rescue from Whakaari",
+   "rating": 8,
+   "date": "2025-04-05",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.4,
+   "votes": 10118,
+   "runtime": 98,
+   "year": 2022,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [
+    "Rory Kennedy"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1259528",
+   "title": "Den of Thieves",
+   "rating": 6,
+   "date": "2025-04-05",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.0,
+   "votes": 157203,
+   "runtime": 140,
+   "year": 2018,
+   "genres": [
+    "Action",
+    "Drama",
+    "Crime",
+    "Thriller"
+   ],
+   "directors": [
+    "Christian Gudegast"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt11127056",
+   "title": "Fire in Paradise",
+   "rating": 7,
+   "date": "2025-04-05",
+   "type": "Short",
+   "group": "Movie",
+   "imdb": 7.3,
+   "votes": 1751,
+   "runtime": 39,
+   "year": 2019,
+   "genres": [
+    "Documentary",
+    "Short"
+   ],
+   "directors": [
+    "Zackary Canepari",
+    "Drea Cooper"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt35629774",
+   "title": "Gone Girls: The Long Island Serial Killer",
+   "rating": 7,
+   "date": "2025-04-04",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.1,
+   "votes": 6842,
+   "runtime": 50,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt27403906",
+   "title": "Weathering",
+   "rating": 4,
+   "date": "2025-04-04",
+   "type": "Short",
+   "group": "Movie",
+   "imdb": 4.3,
+   "votes": 789,
+   "runtime": 20,
+   "year": 2023,
+   "genres": [
+    "Short",
+    "Thriller"
+   ],
+   "directors": [
+    "Megalyn Echikunwoke"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt32648798",
+   "title": "Revelations",
+   "rating": 6,
+   "date": "2025-03-31",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.0,
+   "votes": 5996,
+   "runtime": 122,
+   "year": 2025,
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "directors": [
+    "Yeon Sang-ho"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt35955855",
+   "title": "Con Mum",
+   "rating": 7,
+   "date": "2025-03-27",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 3557,
+   "runtime": 88,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "directors": [
+    "Nick Green"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt21076576",
+   "title": "Closing Dynasty",
+   "rating": 4,
+   "date": "2025-03-25",
+   "type": "Short",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 875,
+   "runtime": 17,
+   "year": 2023,
+   "genres": [
+    "Short"
+   ],
+   "directors": [
+    "Lloyd Lee Choi"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt11390036",
+   "title": "A Fall from Grace",
+   "rating": 5,
+   "date": "2025-03-23",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.9,
+   "votes": 19193,
+   "runtime": 120,
+   "year": 2020,
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "directors": [
+    "Tyler Perry"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt7737800",
+   "title": "Woman of the Hour",
+   "rating": 6,
+   "date": "2025-03-22",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 78200,
+   "runtime": 95,
+   "year": 2023,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "directors": [
+    "Anna Kendrick"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt6803212",
+   "title": "Don't Let Go",
+   "rating": 4,
+   "date": "2025-03-21",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.4,
+   "votes": 15869,
+   "runtime": 103,
+   "year": 2019,
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Mystery",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "directors": [
+    "Jacob Estes"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt23022276",
+   "title": "Pepsi, Where's My Jet?",
+   "rating": 7,
+   "date": "2025-03-20",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.0,
+   "votes": 13933,
+   "runtime": 40,
+   "year": 2022,
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt35924806",
+   "title": "Bert Kreischer: Lucky",
+   "rating": 3,
+   "date": "2025-03-19",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.3,
+   "votes": 960,
+   "runtime": 67,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "directors": [
+    "Jeff Tomsic"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt11656220",
+   "title": "Midnight in the Switchgrass",
+   "rating": 6,
+   "date": "2025-03-19",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 4.6,
+   "votes": 13048,
+   "runtime": 99,
+   "year": 2021,
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ],
+   "directors": [
+    "Randall Emmett"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt9421570",
+   "title": "The Guilty",
+   "rating": 7,
+   "date": "2025-03-17",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.3,
+   "votes": 183807,
+   "runtime": 90,
+   "year": 2021,
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ],
+   "directors": [
+    "Antoine Fuqua"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt24871974",
+   "title": "Subservience",
+   "rating": 5,
+   "date": "2025-03-17",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.4,
+   "votes": 38811,
+   "runtime": 106,
+   "year": 2024,
+   "genres": [
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "directors": [
+    "S.K. Dale"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt24807110",
+   "title": "Don't Move",
+   "rating": 4,
+   "date": "2025-03-17",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.8,
+   "votes": 48260,
+   "runtime": 92,
+   "year": 2024,
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "directors": [
+    "Brian Netto",
+    "Adam Schindler"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt21382296",
+   "title": "Carry-On",
+   "rating": 7,
+   "date": "2025-03-17",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.5,
+   "votes": 202057,
+   "runtime": 119,
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ],
+   "directors": [
+    "Jaume Collet-Serra"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15837600",
+   "title": "Griselda",
+   "rating": 7,
+   "date": "2025-03-17",
+   "type": "TV Mini Series",
+   "group": "Series",
+   "imdb": 7.2,
+   "votes": 50934,
+   "runtime": 60,
+   "year": 2024,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Biography"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt13472984",
+   "title": "Two Distant Strangers",
+   "rating": 6,
+   "date": "2025-03-17",
+   "type": "Short",
+   "group": "Movie",
+   "imdb": 6.8,
+   "votes": 24415,
+   "runtime": 32,
+   "year": 2020,
+   "genres": [
+    "Short",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "directors": [
+    "Travon Free",
+    "Martin Desmond Roe"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt26753003",
+   "title": "Trap",
+   "rating": 6,
+   "date": "2025-03-15",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.8,
+   "votes": 176553,
+   "runtime": 105,
+   "year": 2024,
+   "genres": [
+    "Thriller",
+    "Mystery",
+    "Crime",
+    "Music"
+   ],
+   "directors": [
+    "M. Night Shyamalan"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0411008",
+   "title": "Lost",
+   "rating": 8,
+   "date": "2025-03-14",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.3,
+   "votes": 688046,
+   "runtime": 45,
+   "year": 2004,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Adventure",
+    "Thriller",
+    "Sci-Fi",
+    "Fantasy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt5471480",
+   "title": "Magnus",
+   "rating": 8,
+   "date": "2025-03-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.1,
+   "votes": 3075,
+   "runtime": 78,
+   "year": 2016,
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Sport"
+   ],
+   "directors": [
+    "Benjamin Ree"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt30895834",
+   "title": "Giannis: The Marvelous Journey",
+   "rating": 8,
+   "date": "2025-03-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.2,
+   "votes": 2075,
+   "runtime": 109,
+   "year": 2024,
+   "genres": [
+    "Documentary",
+    "Sport"
+   ],
+   "directors": [
+    "Kristen Lappas"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1570728",
+   "title": "Crazy, Stupid, Love.",
+   "rating": 8,
+   "date": "2025-03-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.4,
+   "votes": 635845,
+   "runtime": 118,
+   "year": 2011,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ],
+   "directors": [
+    "Glenn Ficarra",
+    "John Requa"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15085802",
+   "title": "Untold: Malice at the Palace",
+   "rating": 8,
+   "date": "2025-03-06",
+   "type": "TV Episode",
+   "group": "Series",
+   "imdb": 7.5,
+   "votes": 10482,
+   "runtime": 68,
+   "year": 2021,
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Sport",
+    "Crime"
+   ],
+   "directors": [
+    "Floyd Russ"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt1405406",
+   "title": "The Vampire Diaries",
+   "rating": 6,
+   "date": "2025-03-06",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 7.7,
+   "votes": 392973,
+   "runtime": 43,
+   "year": 2009,
+   "genres": [
+    "Drama",
+    "Horror",
+    "Romance",
+    "Fantasy",
+    "Mystery",
+    "Thriller"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt0120812",
+   "title": "Rush Hour",
+   "rating": 8,
+   "date": "2025-03-06",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.1,
+   "votes": 339619,
+   "runtime": 98,
+   "year": 1998,
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Comedy",
+    "Action"
+   ],
+   "directors": [
+    "Brett Ratner"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2120120",
+   "title": "Pixels",
+   "rating": 5,
+   "date": "2025-03-05",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 5.6,
+   "votes": 185523,
+   "runtime": 105,
+   "year": 2015,
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Action",
+    "Sci-Fi",
+    "Fantasy",
+    "Adventure",
+    "Thriller"
+   ],
+   "directors": [
+    "Chris Columbus"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt35705915",
+   "title": "Andrew Schulz: Life",
+   "rating": 8,
+   "date": "2025-03-04",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.6,
+   "votes": 2751,
+   "runtime": 59,
+   "year": 2025,
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "directors": [
+    "Troy Miller"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt2861424",
+   "title": "Rick and Morty",
+   "rating": 10,
+   "date": "2025-03-04",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 9.0,
+   "votes": 720722,
+   "runtime": 23,
+   "year": 2013,
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt12037194",
+   "title": "Furiosa: A Mad Max Saga",
+   "rating": 7,
+   "date": "2025-03-04",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 7.4,
+   "votes": 332824,
+   "runtime": 148,
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "directors": [
+    "George Miller"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt9362722",
+   "title": "Spider-Man: Across the Spider-Verse",
+   "rating": 8,
+   "date": "2025-03-03",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.5,
+   "votes": 567586,
+   "runtime": 140,
+   "year": 2023,
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Sci-Fi",
+    "Fantasy",
+    "Family"
+   ],
+   "directors": [
+    "Joaquim Dos Santos",
+    "Kemp Powers",
+    "Justin K. Thompson"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt6751668",
+   "title": "Parasite",
+   "rating": 8,
+   "date": "2025-03-03",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.5,
+   "votes": 1215155,
+   "runtime": 132,
+   "year": 2019,
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "directors": [
+    "Bong Joon Ho"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt23849204",
+   "title": "12th Fail",
+   "rating": 8,
+   "date": "2025-03-03",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.6,
+   "votes": 180914,
+   "runtime": 147,
+   "year": 2023,
+   "genres": [
+    "Drama",
+    "Biography"
+   ],
+   "directors": [
+    "Vidhu Vinod Chopra"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt15239678",
+   "title": "Dune: Part Two",
+   "rating": 9,
+   "date": "2025-03-03",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.4,
+   "votes": 823937,
+   "runtime": 166,
+   "year": 2024,
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Sci-Fi",
+    "Action"
+   ],
+   "directors": [
+    "Denis Villeneuve"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt13751694",
+   "title": "Animal",
+   "rating": 6,
+   "date": "2025-03-03",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.2,
+   "votes": 119934,
+   "runtime": 204,
+   "year": 2023,
+   "genres": [
+    "Drama",
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "directors": [
+    "Sandeep Reddy Vanga"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0364569",
+   "title": "Oldboy",
+   "rating": 8,
+   "date": "2025-03-03",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 8.3,
+   "votes": 741826,
+   "runtime": 120,
+   "year": 2003,
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Action",
+    "Drama"
+   ],
+   "directors": [
+    "Park Chan-wook"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0096657",
+   "title": "Mr. Bean",
+   "rating": 8,
+   "date": "2025-03-03",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 8.6,
+   "votes": 155824,
+   "runtime": 25,
+   "year": 1990,
+   "genres": [
+    "Family",
+    "Comedy"
+   ],
+   "directors": [],
+   "poster": null
+  },
+  {
+   "id": "tt5034838",
+   "title": "Godzilla vs. Kong",
+   "rating": 6,
+   "date": "2025-03-02",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.3,
+   "votes": 274472,
+   "runtime": 113,
+   "year": 2021,
+   "genres": [
+    "Sci-Fi",
+    "Action",
+    "Thriller"
+   ],
+   "directors": [
+    "Adam Wingard"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt32221196",
+   "title": "One of Them Days",
+   "rating": 4,
+   "date": "2025-03-02",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.4,
+   "votes": 21442,
+   "runtime": 97,
+   "year": 2025,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Lawrence Lamont"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt13186482",
+   "title": "Mufasa: The Lion King",
+   "rating": 6,
+   "date": "2025-03-02",
+   "type": "Movie",
+   "group": "Movie",
+   "imdb": 6.6,
+   "votes": 86079,
+   "runtime": 118,
+   "year": 2024,
+   "genres": [
+    "Animation",
+    "Musical",
+    "Adventure",
+    "Drama",
+    "Family"
+   ],
+   "directors": [
+    "Barry Jenkins"
+   ],
+   "poster": null
+  },
+  {
+   "id": "tt0903747",
+   "title": "Breaking Bad",
+   "rating": 10,
+   "date": "2025-03-02",
+   "type": "TV Series",
+   "group": "Series",
+   "imdb": 9.5,
+   "votes": 2717281,
+   "runtime": 48,
+   "year": 2008,
+   "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ],
+   "directors": [],
+   "poster": null
+  }
+ ]
+}
