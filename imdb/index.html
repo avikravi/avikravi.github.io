@@ -465,6 +465,36 @@
   .sb.all .mk { background: none; border: 1px solid var(--line-2); color: var(--ink-soft); }
   .svcbar-note { color: var(--ink-faint); font-size: 12.5px; margin: -4px 0 12px; }
   @media (max-width: 760px) { .svcbar { margin: 12px -16px 10px; padding: 2px 16px 6px; } .sb { padding: 8px 12px; font-size: 13px; } }
+  /* Watch next: model-ranked picks */
+  .picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; }
+  .pick { display: grid; grid-template-columns: 92px 1fr; gap: 14px; background: var(--bg-2); border: 1px solid var(--line); border-radius: 14px; padding: 12px; position: relative; }
+  .pick .poster { width: 92px; aspect-ratio: 2 / 3; border-radius: 8px; }
+  .pick .rk { position: absolute; top: -9px; left: -9px; z-index: 4; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #111; font-weight: 800; font-size: 13px; display: grid; place-items: center; box-shadow: 0 2px 8px rgba(0,0,0,.4); }
+  .pick h4 { margin: 0; font-size: 15.5px; line-height: 1.25; }
+  .pick h4 a { color: var(--ink); text-decoration: none; }
+  .pick .pm { color: var(--ink-faint); font-size: 12px; margin-top: 3px; }
+  .pick .scoreline { display: flex; align-items: baseline; gap: 8px; margin-top: 6px; }
+  .pick .big { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+  .pick .vs { color: var(--ink-faint); font-size: 12px; }
+  .pick ul { list-style: none; margin: 6px 0 0; padding: 0; font-size: 12px; color: var(--ink-soft); display: flex; flex-direction: column; gap: 2px; }
+  .pick ul li b { font-variant-numeric: tabular-nums; font-weight: 700; }
+  .pick ul li b.up { color: #7dd87d; } .pick ul li b.down { color: #ff8a80; }
+  .pick .like { font-size: 12px; color: var(--ink-faint); margin-top: 6px; }
+  .pick .like b { color: var(--ink-soft); font-weight: 600; }
+  .picks-bar { margin-bottom: 16px; }
+  .howto { margin-top: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-2); }
+  .howto summary { cursor: pointer; padding: 14px 16px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  .howto summary::-webkit-details-marker { display: none; }
+  .howto summary::after { content: '+'; color: var(--ink-faint); font-size: 18px; }
+  .howto[open] summary::after { content: '−'; }
+  .howto .hb { padding: 0 16px 16px; color: var(--ink-soft); font-size: 13.5px; line-height: 1.6; }
+  .howto ol { margin: 6px 0 12px; padding-left: 20px; }
+  .howto table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 8px 0; }
+  .howto th, .howto td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  .howto th { color: var(--ink-faint); font-weight: 500; }
+  .howto tr.us td { color: var(--ink); font-weight: 600; }
+  .howto .n { text-align: right; font-variant-numeric: tabular-nums; }
+  @media (max-width: 760px) { .picks { grid-template-columns: 1fr; } .pick { grid-template-columns: 78px 1fr; } .pick .poster { width: 78px; } .howto table { font-size: 11.5px; } .howto th, .howto td { padding: 5px 4px; } }
 </style>
 </head>
 <body>
@@ -473,6 +503,7 @@
     <a class="brand" href="#top"><span class="brand-mark">IMDb</span> Avi's Ratings</a>
     <nav class="topnav">
       <a href="#best">Best</a>
+      <a href="#picks">Watch next</a>
       <a href="#taste">Taste</a>
       <a href="#all" data-mode="watched">Watched</a>
       <a href="#all" data-mode="want">Want to watch</a>
@@ -499,6 +530,17 @@
         <div><h2 class="serif">The best of the best</h2><p>Everything I gave a 9 or a 10.</p></div>
       </div>
       <div class="strip" id="bestStrip"></div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2 class="serif">Watch next</h2><p>My watchlist, ranked by a model trained on my own ratings. Only what I can stream right now.</p></div>
+      </div>
+      <div class="svcbar picks-bar" id="pickBar" role="group" aria-label="Which services to pick from"></div>
+      <div class="picks" id="picksList"></div>
+      <details class="howto" id="howto"><summary>How the picks work</summary><div class="hb" id="howtoBody"></div></details>
     </div>
   </section>
 
@@ -635,7 +677,7 @@
   <a href="#all" data-mode="watched" id="tabWatched"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>Watched</a>
   <a href="#all" data-mode="want" id="tabWant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Want</a>
   <a href="#all" id="tabSurprise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="15" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/></svg>Surprise</a>
-  <a href="#taste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Taste</a>
+  <a href="#picks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l13 8-13 8z"/></svg>Next</a>
   <a href="#next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Goals</a>
 </nav>
 
@@ -1242,7 +1284,7 @@
     if (good.length >= 3) pool = good;
     var t = pool[Math.floor(Math.random() * pool.length)];
     var why = state.mode === 'want'
-      ? 'From my watchlist. I\'d probably give it a <b>' + t.pred.toFixed(1) + '</b>' + (t.imdb ? ' (IMDb ' + t.imdb.toFixed(1) + ')' : '') + '.'
+      ? 'From my watchlist. I\'d probably give it a <b>' + t.pred.toFixed(1) + '</b>' + (t.imdb ? ' (IMDb ' + t.imdb.toFixed(1) + ')' : '') + '.' + (t.like ? ' It\'s most like <b>' + esc(t.like[0]) + '</b>, which I gave a ' + t.like[1] + '.' : '')
       : 'I gave it a <b>' + t.rating + '</b> on ' + fmtDate(t.date) + '. Worth a rewatch?';
     var jw = t.jw ? 'https://www.justwatch.com' + t.jw : 'https://www.justwatch.com/us/search?q=' + encodeURIComponent(t.title);
     $('spotlight').innerHTML = '<div class="spot">' +
@@ -1353,6 +1395,77 @@
       : 'Checked by hand on ' + fmtDate(w.checked) + ' (originals and long-running licenses only).') + ' A grey tag means it lives on a service I don\'t have.';
   }
 
+
+  /* ---------- Watch next ---------- */
+  var MODEL_INFO = null, pickSvc = 'mine';
+  function pickPool(key) {
+    return WANT.filter(function (t) {
+      if (!t.where) return false;
+      if (key === 'any') return t.where.length > 0;
+      return matchSvc(t, key);
+    }).sort(function (a, b) { return b.pred - a.pred || (b.votes || 0) - (a.votes || 0); });
+  }
+  function renderPickBar() {
+    var keys = [['mine', 'My services', 'mine', '★']].concat(SVC_BUTTONS.filter(function (b) { return b[0] !== 'mine'; })).concat([['any', 'Anywhere streaming', 'all', '∗']]);
+    $('pickBar').innerHTML = keys.map(function (b) {
+      var n = pickPool(b[0]).length, on = pickSvc === b[0];
+      return '<button class="sb ' + b[2] + (on ? ' on' : '') + '" data-pk="' + esc(b[0]) + '" aria-pressed="' + on + '"' + (!n && !on ? ' disabled' : '') + '><span class="mk">' + b[3] + '</span>' + esc(b[1]) + ' <span class="ct">' + n.toLocaleString() + '</span></button>';
+    }).join('');
+  }
+  function reasonHTML(r) {
+    var m = /^([+−])(\d+\.\d) (.*)$/.exec(r);
+    if (!m) return '<li>' + esc(r) + '</li>';
+    return '<li><b class="' + (m[1] === '+' ? 'up' : 'down') + '">' + m[1] + m[2] + '</b> ' + esc(m[3]) + '</li>';
+  }
+  function renderPicks() {
+    renderPickBar();
+    var pool = pickPool(pickSvc), box = $('picksList');
+    var missing = WANT.filter(function (t) { return !t.where; }).length;
+    if (!pool.length) {
+      box.innerHTML = '<div class="empty">' + (missing ? 'Streaming info is still being looked up for ' + missing.toLocaleString() + ' watchlist titles. Picks show up here as soon as it lands.' : 'Nothing on this service right now.') + '</div>';
+      return;
+    }
+    box.innerHTML = pool.slice(0, 12).map(function (t, i) {
+      var link = 'https://www.imdb.com/title/' + esc(t.id) + '/';
+      return '<div class="pick"><span class="rk">' + (i + 1) + '</span>' +
+        '<a href="' + link + '" target="_blank" rel="noopener"><div class="poster">' + posterInner(t, true) + '</div></a>' +
+        '<div><h4><a href="' + link + '" target="_blank" rel="noopener">' + esc(t.title) + '</a></h4>' +
+        '<div class="pm">' + [t.year, typeLabel(t), fmtRuntime(t.runtime)].filter(Boolean).map(esc).join(' · ') + '</div>' +
+        '<div class="scoreline"><span class="big" style="color:' + rColor(t.pred) + '">~' + t.pred.toFixed(1) + '</span><span class="vs">my predicted rating' + (t.imdb ? ' · IMDb ' + t.imdb.toFixed(1) : '') + '</span></div>' +
+        (t.why && t.why.length ? '<ul>' + t.why.map(reasonHTML).join('') + '</ul>' : '') +
+        (t.like ? '<div class="like">Most like <b>' + esc(t.like[0]) + '</b>, which I gave a ' + t.like[1] + '</div>' : '') +
+        whereTags(t, 3) + '</div></div>';
+    }).join('');
+    if (missing) box.insertAdjacentHTML('beforeend', '<p class="svcbar-note" style="grid-column:1/-1;margin:4px 0 0">Streaming info is still being looked up for ' + missing.toLocaleString() + ' watchlist titles, so this list will grow.</p>');
+  }
+  function renderHowto() {
+    var m = MODEL_INFO, body = $('howtoBody');
+    if (!m) { body.innerHTML = '<p>The ~ scores currently come from a simple rule: the IMDb score, nudged by how I rate that title\'s genres and type compared with IMDb. A trained model replaces this after the next data refresh.</p>'; return; }
+    var R = m.results, order = ['mean', 'imdb', 'old', 'ridge', 'knn', 'model'];
+    var rows = order.filter(function (k) { return R[k]; }).map(function (k) {
+      var r = R[k];
+      return '<tr' + (k === 'model' ? ' class="us"' : '') + '><td>' + esc(r.label) + '</td><td class="n">' + r.mae.toFixed(2) + '</td><td class="n">' + (r.rank_corr == null ? '—' : r.rank_corr.toFixed(2)) + '</td><td class="n">' + Math.round(r.top_hit * 100) + '%</td></tr>';
+    }).join('');
+    body.innerHTML =
+      '<p>Every ~ score is a prediction of what I\'d rate a title, learned from the ' + m.trained_on + ' titles I\'ve already rated. It works in three steps:</p>' +
+      '<ol>' +
+      '<li><b>Start from IMDb.</b> The IMDb score is by far the strongest clue, so every prediction starts there.</li>' +
+      '<li><b>Learn my gap from IMDb.</b> A ridge regression (a linear model that is held back from leaning too hard on any one clue) learns how my ratings differ from IMDb\'s, using ' + m.features + ' clues: genres, movie or series or documentary, length, release decade and how popular the title is.</li>' +
+      '<li><b>Ask similar titles.</b> It also finds the 7 titles I\'ve rated that are most like this one (shared genres, same type, similar IMDb score, same director) and checks how far I was from IMDb on those.</li>' +
+      '</ol>' +
+      '<p>The two are blended (' + Math.round(m.blend * 100) + '% regression, ' + Math.round((1 - m.blend) * 100) + '% similar titles). Watch next keeps only what\'s streaming on the services you pick, highest prediction first. The lines on each pick are the biggest pushes up or down from IMDb, in rating points.</p>' +
+      '<p><b>How well does it work?</b> I hid a fifth of my ratings, trained on the rest, predicted the hidden ones, and repeated that ' + (m.folds * m.repeats) + ' times. The settings were tuned on different splits from the ones scored here.</p>' +
+      '<table><thead><tr><th>Method</th><th class="n">Average miss</th><th class="n">Ranking match</th><th class="n">Top picks I loved</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+      '<p style="font-size:12.5px;color:var(--ink-faint)">Average miss: how many points off a prediction is, on average. Ranking match: how closely its order matches mine (1 is perfect). Top picks I loved: of the titles it ranks in its top quarter, the share I actually rated 8 or higher.</p>' +
+      '<p><b>Honest read:</b> with ' + m.trained_on + ' ratings, IMDb\'s own score does most of the work, and the personal model only improves on it a little. It learns from every new rating, so each fresh IMDb export makes it better.</p>';
+  }
+  function setupPicks() {
+    renderPicks(); renderHowto();
+    $('pickBar').addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-pk]'); if (!b || b.disabled) return;
+      pickSvc = b.dataset.pk; renderPicks();
+    });
+  }
   Promise.all([
     fetch('data.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
     fetch('goals.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return null; })
@@ -1361,12 +1474,13 @@
     STREAM_CHECKED = res[0].streaming_checked || null;
     if (STREAM_CHECKED) $('updated').setAttribute('data-stream', STREAM_CHECKED);
     buildModel();
-    WANT.forEach(function (t) { t.pred = predict(t); });
+    MODEL_INFO = res[0].model || null;
+    WANT.forEach(function (t) { if (typeof t.pred !== 'number') t.pred = predict(t); });
     $('modeWatched').textContent = 'I\'ve watched · ' + RATED.length;
     $('modeWant').textContent = 'Want to watch · ' + WANT.length.toLocaleString();
     $('updated').textContent = 'Last rating: ' + fmtDate(res[0].updated) + (STREAM_CHECKED ? ' · Streaming info from JustWatch (US), checked ' + fmtDate(STREAM_CHECKED) : '');
     readURL();
-    renderStats(); renderHeroWall(); renderBest(); renderTaste(); setupControls(); render();
+    renderStats(); renderHeroWall(); renderBest(); renderTaste(); setupControls(); render(); setupPicks();
     if (res[1]) {
       var mode = 'all';
       renderNext(res[1], mode);

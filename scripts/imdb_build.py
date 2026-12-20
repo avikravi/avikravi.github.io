@@ -22,6 +22,7 @@ import json
 import os
 import sys
 import time
+import imdb_model
 import urllib.error
 import urllib.request
 
@@ -328,12 +329,14 @@ def build(offline):
     if streaming_checked is None and os.path.exists(DATA_PATH):
         with open(DATA_PATH, encoding="utf-8") as handle:
             streaming_checked = json.load(handle).get("streaming_checked")
+    model = imdb_model.apply(titles, want)
     data = {
         "count": len(titles),
         "streaming_checked": streaming_checked,
         "updated": max(item["date"] for item in titles),
         "titles": titles,
         "want": want,
+        "model": model,
     }
     with open(DATA_PATH, "w", encoding="utf-8") as handle:
         json.dump(data, handle, ensure_ascii=False, separators=(",", ":"))

@@ -981,6 +981,18 @@ imdb/                   URL: /imdb. Added 2026-12-20. "Avi's Ratings": standalon
                          overall gap (k=3). Label it a guess, never a rating. Sections: hero poster wall + stats, 9s and
                          10s strip, taste panels (rating bars, genre averages, biggest gaps vs IMDb, per-month "When I
                          watched" bars; all click through to filters), the explorer, "Up next: 2027 goals".
+                         WATCH NEXT + MODEL (2026-12-20, Avi: "create a machine learning methodology to predict what i should
+                         watch next given the services i have"): scripts/imdb_model.py (pure Python, no numpy) runs inside
+                         imdb_build.py and writes want[].pred / why (top pushes from IMDb, "+0.2 text") / like ([title,
+                         rating] of the most similar 8+), plus data.json "model" (CV results vs baselines, blend, penalty).
+                         Model = IMDb score + blend of (a) ridge regression on my gap from IMDb (genres, type, length,
+                         decade, log votes, IMDb x doc/series) and (b) 7 nearest rated titles' gaps. Penalty/blend tuned
+                         on CV seeds 1000+, scored on seeds 2000+ (5 folds x 8 repeats). As of 2026-12-20 it barely beats
+                         "IMDb + my usual gap" (MAE 0.70 vs 0.71, top-quarter 8+ hit rate 88% vs 86%); the page says so
+                         plainly, keep that honesty. The JS genre-gap predict() is only a fallback when data.json has no
+                         pred. #picks section ("Watch next", nav + phone tab "Next"): top 12 watchlist titles on the chosen
+                         service (#pickBar: My services default, each service, Free, Anywhere), with reasons, "Most like"
+                         and a "How the picks work" <details> with the CV table.
                          SERVICE BUTTONS (2026-12-20, Avi asked for clickable streaming buttons on Want to watch): #svcBar sits
                          above the results on every screen size, both modes: Everything, My services, Netflix, Prime Video,
                          Apple TV, YouTube (incl. Premium), Samsung TV Plus, Free with ads, brand-colored, with live counts,
